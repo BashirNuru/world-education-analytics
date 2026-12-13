@@ -1,0 +1,15 @@
+# Large raw downloads (fetched by src/s00_download_uis.py)
+data/raw/uis_2026_11/*.zip
+data/raw/uis_2026_11/*.part
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and local config
+.env
+*.env
+.DS_Store

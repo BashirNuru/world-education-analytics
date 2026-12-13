@@ -1,0 +1,218 @@
+iso3,name,region,income,lending,fragile,lat,lon
+ABW,Aruba,Latin America & Caribbean,High income,Not classified,False,12.5167,-70.0167
+AFG,Afghanistan,Middle East & North Africa,Low income,IDA,True,34.5228,69.1761
+AGO,Angola,Sub-Saharan Africa,Lower middle income,IBRD,False,-8.81155,13.242
+ALB,Albania,Europe & Central Asia,Upper middle income,IBRD,False,41.3317,19.8172
+AND,Andorra,Europe & Central Asia,High income,Not classified,False,42.5075,1.5218
+ARE,United Arab Emirates,Middle East & North Africa,High income,Not classified,False,24.4764,54.3705
+ARG,Argentina,Latin America & Caribbean,Upper middle income,IBRD,False,-34.6118,-58.4173
+ARM,Armenia,Europe & Central Asia,Upper middle income,IBRD,False,40.1596,44.509
+ASM,American Samoa,East Asia & Pacific,High income,Not classified,False,-14.2846,-170.691
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,IBRD,False,17.1175,-61.8456
+AUS,Australia,East Asia & Pacific,High income,Not classified,False,-35.282,149.129
+AUT,Austria,Europe & Central Asia,High income,Not classified,False,48.2201,16.3798
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,IBRD,False,40.3834,49.8932
+BDI,Burundi,Sub-Saharan Africa,Low income,IDA,True,-3.3784,29.3639
+BEL,Belgium,Europe & Central Asia,High income,Not classified,False,50.8371,4.36761
+BEN,Benin,Sub-Saharan Africa,Lower middle income,IDA,False,6.4779,2.6323
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,IDA,True,12.3605,-1.53395
+BGD,Bangladesh,South Asia,Lower middle income,IDA,False,23.7055,90.4113
+BGR,Bulgaria,Europe & Central Asia,High income,IBRD,False,42.7105,23.3238
+BHR,Bahrain,Middle East & North Africa,High income,Not classified,False,26.1921,50.5354
+BHS,"Bahamas, The",Latin America & Caribbean,High income,Not classified,False,25.0661,-77.339
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,IBRD,False,43.8607,18.4214
+BLR,Belarus,Europe & Central Asia,Upper middle income,IBRD,False,53.9678,27.5766
+BLZ,Belize,Latin America & Caribbean,Upper middle income,Blend,False,17.2534,-88.7713
+BMU,Bermuda,North America,High income,Not classified,False,32.3293,-64.706
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,IBRD,False,-13.9908,-66.1936
+BRA,Brazil,Latin America & Caribbean,Upper middle income,IBRD,False,-15.7801,-47.9292
+BRB,Barbados,Latin America & Caribbean,High income,IBRD,False,13.0935,-59.6105
+BRN,Brunei Darussalam,East Asia & Pacific,High income,Not classified,False,4.94199,114.946
+BTN,Bhutan,South Asia,Lower middle income,IDA,False,27.5768,89.6177
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,IBRD,False,-24.6544,25.9201
+CAF,Central African Republic,Sub-Saharan Africa,Low income,IDA,True,5.63056,21.6407
+CAN,Canada,North America,High income,Not classified,False,45.4215,-75.6919
+CHE,Switzerland,Europe & Central Asia,High income,Not classified,False,46.948,7.44821
+CHI,Channel Islands,Europe & Central Asia,High income,Not classified,False,,
+CHL,Chile,Latin America & Caribbean,High income,IBRD,False,-33.475,-70.6475
+CHN,China,East Asia & Pacific,Upper middle income,IBRD,False,40.0495,116.286
+CIV,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,Blend,False,5.332,-4.0305
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,Blend,True,3.8721,11.5174
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,IDA,True,-4.325,15.3222
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,Blend,True,-4.2767,15.2662
+COL,Colombia,Latin America & Caribbean,Upper middle income,IBRD,False,4.60987,-74.082
+COM,Comoros,Sub-Saharan Africa,Lower middle income,IDA,True,-11.6986,43.2418
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,Blend,False,14.9218,-23.5087
+CRI,Costa Rica,Latin America & Caribbean,High income,IBRD,False,9.63701,-84.0089
+CUB,Cuba,Latin America & Caribbean,Upper middle income,Not classified,False,23.1333,-82.3667
+CUW,Curacao,Latin America & Caribbean,High income,Not classified,False,,
+CYM,Cayman Islands,Latin America & Caribbean,High income,Not classified,False,19.3022,-81.3857
+CYP,Cyprus,Europe & Central Asia,High income,Not classified,False,35.1676,33.3736
+CZE,Czechia,Europe & Central Asia,High income,Not classified,False,50.0878,14.4205
+DEU,Germany,Europe & Central Asia,High income,Not classified,False,52.5235,13.4115
+DJI,Djibouti,Middle East & North Africa,Lower middle income,IDA,False,11.5806,43.1425
+DMA,Dominica,Latin America & Caribbean,Upper middle income,Blend,False,15.2976,-61.39
+DNK,Denmark,Europe & Central Asia,High income,Not classified,False,55.6763,12.5681
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,IBRD,False,18.479,-69.8908
+DZA,Algeria,Middle East & North Africa,Upper middle income,IBRD,False,36.7397,3.05097
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,IBRD,False,-0.229498,-78.5243
+EGY,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,IBRD,False,30.0982,31.2461
+ERI,Eritrea,Sub-Saharan Africa,Low income,IDA,True,15.3315,38.9183
+ESP,Spain,Europe & Central Asia,High income,Not classified,False,40.4167,-3.70327
+EST,Estonia,Europe & Central Asia,High income,Not classified,False,59.4392,24.7586
+ETH,Ethiopia,Sub-Saharan Africa,Low income,IDA,True,9.02274,38.7468
+FIN,Finland,Europe & Central Asia,High income,Not classified,False,60.1608,24.9525
+FJI,Fiji,East Asia & Pacific,Upper middle income,Blend,False,-18.1149,178.399
+FRA,France,Europe & Central Asia,High income,Not classified,False,48.8566,2.35097
+FRO,Faroe Islands,Europe & Central Asia,High income,Not classified,False,61.8926,-6.91181
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,IDA,True,6.91771,158.185
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,IBRD,False,0.38832,9.45162
+GBR,United Kingdom,Europe & Central Asia,High income,Not classified,False,51.5002,-0.126236
+GEO,Georgia,Europe & Central Asia,Upper middle income,IBRD,False,41.71,44.793
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,IDA,False,5.57045,-0.20795
+GIB,Gibraltar,Europe & Central Asia,High income,Not classified,False,,
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,IDA,False,9.51667,-13.7
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,IDA,False,13.4495,-16.5885
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,IDA,True,11.8037,-15.1804
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,IBRD,False,3.7523,8.7741
+GRC,Greece,Europe & Central Asia,High income,Not classified,False,37.9792,23.7166
+GRD,Grenada,Latin America & Caribbean,Upper middle income,Blend,False,12.0653,-61.7449
+GRL,Greenland,Europe & Central Asia,High income,Not classified,False,64.1836,-51.7214
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,IBRD,False,14.6248,-90.5328
+GUM,Guam,East Asia & Pacific,High income,Not classified,False,13.4443,144.794
+GUY,Guyana,Latin America & Caribbean,High income,IDA,False,6.80461,-58.1548
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,Not classified,False,22.3964,114.109
+HND,Honduras,Latin America & Caribbean,Lower middle income,IDA,False,15.1333,-87.4667
+HRV,Croatia,Europe & Central Asia,High income,IBRD,False,45.8069,15.9614
+HTI,Haiti,Latin America & Caribbean,Lower middle income,IDA,True,18.5392,-72.3288
+HUN,Hungary,Europe & Central Asia,High income,Not classified,False,47.4984,19.0408
+IDN,Indonesia,East Asia & Pacific,Upper middle income,IBRD,False,-6.19752,106.83
+IMN,Isle of Man,Europe & Central Asia,High income,Not classified,False,54.1509,-4.47928
+IND,India,South Asia,Lower middle income,IBRD,False,28.6353,77.225
+IRL,Ireland,Europe & Central Asia,High income,Not classified,False,53.3441,-6.26749
+IRN,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income,IBRD,False,35.6878,51.4447
+IRQ,Iraq,Middle East & North Africa,Upper middle income,IBRD,True,33.3302,44.394
+ISL,Iceland,Europe & Central Asia,High income,Not classified,False,64.1353,-21.8952
+ISR,Israel,Middle East & North Africa,High income,Not classified,False,31.7717,35.2035
+ITA,Italy,Europe & Central Asia,High income,Not classified,False,41.8955,12.4823
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,IBRD,False,17.9927,-76.792
+JOR,Jordan,Middle East & North Africa,Upper middle income,IBRD,False,31.9497,35.9263
+JPN,Japan,East Asia & Pacific,High income,Not classified,False,35.67,139.77
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,IBRD,False,51.1879,71.4382
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,Blend,False,-1.27975,36.8126
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,IDA,False,42.8851,74.6057
+KHM,Cambodia,East Asia & Pacific,Lower middle income,IDA,False,11.5556,104.874
+KIR,Kiribati,East Asia & Pacific,Lower middle income,IDA,True,1.32905,172.979
+KNA,St. Kitts and Nevis,Latin America & Caribbean,High income,IBRD,False,17.3,-62.7309
+KOR,"Korea, Rep.",East Asia & Pacific,High income,Not classified,False,37.5323,126.957
+KWT,Kuwait,Middle East & North Africa,High income,Not classified,False,29.3721,47.9824
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,IDA,False,18.5826,102.177
+LBN,Lebanon,Middle East & North Africa,Lower middle income,IBRD,True,33.8872,35.5134
+LBR,Liberia,Sub-Saharan Africa,Low income,IDA,False,6.30039,-10.7957
+LBY,Libya,Middle East & North Africa,Upper middle income,IBRD,True,32.8578,13.1072
+LCA,St. Lucia,Latin America & Caribbean,Upper middle income,Blend,False,14.0,-60.9832
+LIE,Liechtenstein,Europe & Central Asia,High income,Not classified,False,47.1411,9.52148
+LKA,Sri Lanka,South Asia,Upper middle income,IDA,False,6.92148,79.8528
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,IDA,False,-29.5208,27.7167
+LTU,Lithuania,Europe & Central Asia,High income,Not classified,False,54.6896,25.2799
+LUX,Luxembourg,Europe & Central Asia,High income,Not classified,False,49.61,6.1296
+LVA,Latvia,Europe & Central Asia,High income,Not classified,False,56.9465,24.1048
+MAC,"Macao SAR, China",East Asia & Pacific,High income,Not classified,False,22.1667,113.55
+MAF,St. Martin (French part),Latin America & Caribbean,High income,Not classified,False,,
+MAR,Morocco,Middle East & North Africa,Lower middle income,IBRD,False,33.9905,-6.8704
+MCO,Monaco,Europe & Central Asia,High income,Not classified,False,43.7325,7.41891
+MDA,Moldova,Europe & Central Asia,Upper middle income,IBRD,False,47.0167,28.8497
+MDG,Madagascar,Sub-Saharan Africa,Low income,IDA,False,-20.4667,45.7167
+MDV,Maldives,South Asia,Upper middle income,IDA,False,4.1742,73.5109
+MEX,Mexico,Latin America & Caribbean,Upper middle income,IBRD,False,19.427,-99.1276
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,IDA,True,7.11046,171.135
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,IBRD,False,42.0024,21.4361
+MLI,Mali,Sub-Saharan Africa,Low income,IDA,True,13.5667,-7.50034
+MLT,Malta,Middle East & North Africa,High income,Not classified,False,35.9042,14.5189
+MMR,Myanmar,East Asia & Pacific,Lower middle income,IDA,True,21.914,95.9562
+MNE,Montenegro,Europe & Central Asia,Upper middle income,IBRD,False,42.4602,19.2595
+MNG,Mongolia,East Asia & Pacific,Upper middle income,IBRD,False,47.9129,106.937
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,Not classified,False,15.1935,145.765
+MOZ,Mozambique,Sub-Saharan Africa,Low income,IDA,True,-25.9664,32.5713
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,IDA,False,18.2367,-15.9824
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,IBRD,False,-20.1605,57.4977
+MWI,Malawi,Sub-Saharan Africa,Low income,IDA,False,-13.9899,33.7703
+MYS,Malaysia,East Asia & Pacific,Upper middle income,IBRD,False,3.12433,101.684
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,IBRD,False,-22.5648,17.0931
+NCL,New Caledonia,East Asia & Pacific,High income,Not classified,False,-22.2677,166.464
+NER,Niger,Sub-Saharan Africa,Low income,IDA,True,13.514,2.1073
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,Blend,True,9.05804,7.48906
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,IDA,False,12.1475,-86.2734
+NLD,Netherlands,Europe & Central Asia,High income,Not classified,False,52.3738,4.89095
+NOR,Norway,Europe & Central Asia,High income,Not classified,False,59.9138,10.7387
+NPL,Nepal,South Asia,Lower middle income,IDA,False,27.6939,85.3157
+NRU,Naoero,East Asia & Pacific,High income,IBRD,False,-0.5477,166.920867
+NZL,New Zealand,East Asia & Pacific,High income,Not classified,False,-41.2865,174.776
+OMN,Oman,Middle East & North Africa,High income,Not classified,False,23.6105,58.5874
+PAK,Pakistan,Middle East & North Africa,Lower middle income,Blend,False,30.5167,72.8
+PAN,Panama,Latin America & Caribbean,High income,IBRD,False,8.99427,-79.5188
+PER,Peru,Latin America & Caribbean,Upper middle income,IBRD,False,-12.0931,-77.0465
+PHL,Philippines,East Asia & Pacific,Upper middle income,IBRD,False,14.5515,121.035
+PLW,Palau,East Asia & Pacific,High income,IBRD,False,7.34194,134.479
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,Blend,True,-9.47357,147.194
+POL,Poland,Europe & Central Asia,High income,IBRD,False,52.26,21.02
+PRI,Puerto Rico (US),Latin America & Caribbean,High income,Not classified,False,18.23,-66.0
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Not classified,False,39.0319,125.754
+PRT,Portugal,Europe & Central Asia,High income,Not classified,False,38.7072,-9.13552
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,IBRD,False,-25.3005,-57.6362
+PSE,West Bank and Gaza,Middle East & North Africa,Lower middle income,Not classified,True,,
+PYF,French Polynesia,East Asia & Pacific,High income,Not classified,False,-17.535,-149.57
+QAT,Qatar,Middle East & North Africa,High income,Not classified,False,25.2948,51.5082
+ROU,Romania,Europe & Central Asia,High income,IBRD,False,44.4479,26.0979
+RUS,Russian Federation,Europe & Central Asia,High income,IBRD,False,55.7558,37.6176
+RWA,Rwanda,Sub-Saharan Africa,Low income,IDA,False,-1.95325,30.0587
+SAU,Saudi Arabia,Middle East & North Africa,High income,Not classified,False,24.6748,46.6977
+SDN,Sudan,Sub-Saharan Africa,Low income,IDA,True,15.5932,32.5363
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,IDA,False,14.7247,-17.4734
+SGP,Singapore,East Asia & Pacific,High income,Not classified,False,1.28941,103.85
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,IDA,True,-9.42676,159.949
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,IDA,False,8.4821,-13.2134
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,IBRD,False,13.7034,-89.2073
+SMR,San Marino,Europe & Central Asia,High income,Not classified,False,43.9322,12.4486
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,IDA,True,2.07515,45.3254
+SRB,Serbia,Europe & Central Asia,Upper middle income,IBRD,False,44.8024,20.4656
+SSD,South Sudan,Sub-Saharan Africa,Low income,IDA,True,4.85,31.6
+STP,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,IDA,True,0.20618,6.6071
+SUR,Suriname,Latin America & Caribbean,Upper middle income,Blend,False,5.8232,-55.1679
+SVK,Slovak Republic,Europe & Central Asia,High income,Not classified,False,48.1484,17.1073
+SVN,Slovenia,Europe & Central Asia,High income,Not classified,False,46.0546,14.5044
+SWE,Sweden,Europe & Central Asia,High income,Not classified,False,59.3327,18.0645
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,Blend,False,-26.5225,31.4659
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,Not classified,False,,
+SYC,Seychelles,Sub-Saharan Africa,High income,IBRD,False,-4.6309,55.4466
+SYR,Syrian Arab Republic,Middle East & North Africa,Low income,IDA,True,33.5146,36.3119
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,Not classified,False,21.4602778,-71.141389
+TCD,Chad,Sub-Saharan Africa,Low income,IDA,True,12.1048,15.0445
+TGO,Togo,Sub-Saharan Africa,Lower middle income,IDA,False,6.1228,1.2255
+THA,Thailand,East Asia & Pacific,Upper middle income,IBRD,False,13.7308,100.521
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,IDA,False,38.5878,68.7864
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,IBRD,False,37.9509,58.3794
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,Blend,True,-8.56667,125.567
+TON,Tonga,East Asia & Pacific,Upper middle income,IDA,False,-21.136,-175.216
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,IBRD,False,10.6596,-61.4789
+TUN,Tunisia,Middle East & North Africa,Lower middle income,IBRD,False,36.7899,10.21
+TUR,Turkiye,Europe & Central Asia,Upper middle income,IBRD,False,39.7153,32.3606
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,IDA,True,-8.6314877,179.089567
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,IDA,False,-6.17486,35.7382
+UGA,Uganda,Sub-Saharan Africa,Low income,IDA,False,0.314269,32.5729
+UKR,Ukraine,Europe & Central Asia,Upper middle income,IBRD,True,50.4536,30.5038
+URY,Uruguay,Latin America & Caribbean,High income,IBRD,False,-34.8941,-56.0675
+USA,United States,North America,High income,Not classified,False,38.8895,-77.032
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,Blend,False,41.3052,69.269
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Blend,False,13.2035,-61.2653
+VEN,"Venezuela, RB",Latin America & Caribbean,Lower middle income,IBRD,True,9.08165,-69.8371
+VGB,British Virgin Islands,Latin America & Caribbean,High income,Not classified,False,18.431389,-64.623056
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,High income,Not classified,False,18.3358,-64.8963
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,IBRD,False,21.0069,105.825
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,IDA,False,-17.7404,168.321
+WSM,Samoa,East Asia & Pacific,Upper middle income,IDA,False,-13.8314,-171.752
+XKX,Kosovo,Europe & Central Asia,Upper middle income,IDA,False,42.565,20.926
+YEM,"Yemen, Rep.",Middle East & North Africa,Low income,IDA,True,15.352,44.2075
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,IBRD,False,-25.746,28.1871
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,IDA,False,-15.3982,28.2937
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,Blend,True,-17.8312,31.0672

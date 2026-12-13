@@ -1,0 +1,14 @@
+rule,variable,cells_affected
+MAGNITUDE=NA (not applicable) set to missing,all,912
+Zero in strictly-positive indicator set to missing,"ptr_prim,ptr_lsec,edu_exp_gdp,edu_exp_govshare,exp_per_prim_gdppc,exp_per_prim_ppp,ger_prim,ger_lsec,ger_usec,sle_1t3",0
+Value above plausibility bound 150 set to missing,ptr_prim,2
+Value above plausibility bound 150 set to missing,ptr_lsec,1
+Value above plausibility bound 20 set to missing,edu_exp_gdp,1
+Value above plausibility bound 50 set to missing,edu_exp_govshare,1
+Value above plausibility bound 200 set to missing,exp_per_prim_gdppc,3
+Value above plausibility bound 200 set to missing,ger_prim,0
+Value above plausibility bound 200 set to missing,ger_lsec,7
+Value above plausibility bound 200 set to missing,ger_usec,9
+Value above plausibility bound 150 set to missing,ger_tert,7
+"Percentage outside [0,100] clipped",rate indicators,0
+Territories without World Bank region dropped,country,26

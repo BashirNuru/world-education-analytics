@@ -1,0 +1,242 @@
+COUNTRY_ID,COUNTRY_NAME_EN,region,income,fragile
+ABW,Aruba,Latin America & Caribbean,High income,False
+AFG,Afghanistan,Middle East & North Africa,Low income,True
+AGO,Angola,Sub-Saharan Africa,Lower middle income,False
+AIA,Anguilla,,,False
+ALA,Åland Islands,,,False
+ALB,Albania,Europe & Central Asia,Upper middle income,False
+AND,Andorra,Europe & Central Asia,High income,False
+ANT,Netherlands Antilles,,,False
+ARE,United Arab Emirates,Middle East & North Africa,High income,False
+ARG,Argentina,Latin America & Caribbean,Upper middle income,False
+ARM,Armenia,Europe & Central Asia,Upper middle income,False
+ASM,American Samoa,East Asia & Pacific,High income,False
+ATG,Antigua and Barbuda,Latin America & Caribbean,High income,False
+AUS,Australia,East Asia & Pacific,High income,False
+AUT,Austria,Europe & Central Asia,High income,False
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,False
+BDI,Burundi,Sub-Saharan Africa,Low income,True
+BEL,Belgium,Europe & Central Asia,High income,False
+BEN,Benin,Sub-Saharan Africa,Lower middle income,False
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,True
+BGD,Bangladesh,South Asia,Lower middle income,False
+BGR,Bulgaria,Europe & Central Asia,High income,False
+BHR,Bahrain,Middle East & North Africa,High income,False
+BHS,Bahamas,Latin America & Caribbean,High income,False
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,False
+BLM,Saint-Barthélemy,,,False
+BLR,Belarus,Europe & Central Asia,Upper middle income,False
+BLZ,Belize,Latin America & Caribbean,Upper middle income,False
+BMU,Bermuda,North America,High income,False
+BOL,Bolivia (Plurinational State of),Latin America & Caribbean,Lower middle income,False
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False
+BRB,Barbados,Latin America & Caribbean,High income,False
+BRN,Brunei Darussalam,East Asia & Pacific,High income,False
+BTN,Bhutan,South Asia,Lower middle income,False
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,False
+CAF,Central African Republic,Sub-Saharan Africa,Low income,True
+CAN,Canada,North America,High income,False
+CHE,Switzerland,Europe & Central Asia,High income,False
+CHL,Chile,Latin America & Caribbean,High income,False
+CHN,China,East Asia & Pacific,Upper middle income,False
+CIV,Côte d'Ivoire,Sub-Saharan Africa,Lower middle income,False
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,True
+COD,Democratic Republic of the Congo,Sub-Saharan Africa,Low income,True
+COG,Congo,Sub-Saharan Africa,Lower middle income,True
+COK,Cook Islands,,,False
+COL,Colombia,Latin America & Caribbean,Upper middle income,False
+COM,Comoros,Sub-Saharan Africa,Lower middle income,True
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,False
+CRI,Costa Rica,Latin America & Caribbean,High income,False
+CUB,Cuba,Latin America & Caribbean,Upper middle income,False
+CUW,Curaçao,Latin America & Caribbean,High income,False
+CYM,Cayman Islands,Latin America & Caribbean,High income,False
+CYP,Cyprus,Europe & Central Asia,High income,False
+CZE,Czechia,Europe & Central Asia,High income,False
+DEU,Germany,Europe & Central Asia,High income,False
+DJI,Djibouti,Middle East & North Africa,Lower middle income,False
+DMA,Dominica,Latin America & Caribbean,Upper middle income,False
+DNK,Denmark,Europe & Central Asia,High income,False
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,False
+DZA,Algeria,Middle East & North Africa,Upper middle income,False
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,False
+EGY,Egypt,Middle East & North Africa,Lower middle income,False
+ERI,Eritrea,Sub-Saharan Africa,Low income,True
+ESH,Western Sahara,,,False
+ESP,Spain,Europe & Central Asia,High income,False
+EST,Estonia,Europe & Central Asia,High income,False
+ETH,Ethiopia,Sub-Saharan Africa,Low income,True
+FIN,Finland,Europe & Central Asia,High income,False
+FJI,Fiji,East Asia & Pacific,Upper middle income,False
+FLK,Falkland Islands (Malvinas),,,False
+FRA,France,Europe & Central Asia,High income,False
+FRO,Faeroe Islands,Europe & Central Asia,High income,False
+FSM,Micronesia (Federated States of),East Asia & Pacific,Upper middle income,True
+GAB,Gabon,Sub-Saharan Africa,Upper middle income,False
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe & Central Asia,High income,False
+GEO,Georgia,Europe & Central Asia,Upper middle income,False
+GGY,Guernsey,,,False
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,False
+GIB,Gibraltar,Europe & Central Asia,High income,False
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,False
+GLP,Guadeloupe,,,False
+GMB,Gambia,Sub-Saharan Africa,Low income,False
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,True
+GNQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,False
+GRC,Greece,Europe & Central Asia,High income,False
+GRD,Grenada,Latin America & Caribbean,Upper middle income,False
+GRL,Greenland,Europe & Central Asia,High income,False
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,False
+GUF,French Guiana,,,False
+GUM,Guam,East Asia & Pacific,High income,False
+GUY,Guyana,Latin America & Caribbean,High income,False
+HKG,"China, Hong Kong Special Administrative Region",East Asia & Pacific,High income,False
+HND,Honduras,Latin America & Caribbean,Lower middle income,False
+HRV,Croatia,Europe & Central Asia,High income,False
+HTI,Haiti,Latin America & Caribbean,Lower middle income,True
+HUN,Hungary,Europe & Central Asia,High income,False
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False
+IMN,Isle of Man,Europe & Central Asia,High income,False
+IND,India,South Asia,Lower middle income,False
+IRL,Ireland,Europe & Central Asia,High income,False
+IRN,Iran (Islamic Republic of),Middle East & North Africa,Upper middle income,False
+IRQ,Iraq,Middle East & North Africa,Upper middle income,True
+ISL,Iceland,Europe & Central Asia,High income,False
+ISR,Israel,Middle East & North Africa,High income,False
+ITA,Italy,Europe & Central Asia,High income,False
+JAM,Jamaica,Latin America & Caribbean,Upper middle income,False
+JEY,Jersey,,,False
+JOR,Jordan,Middle East & North Africa,Upper middle income,False
+JPN,Japan,East Asia & Pacific,High income,False
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,False
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,False
+KGZ,Kyrgyzstan,Europe & Central Asia,Lower middle income,False
+KHM,Cambodia,East Asia & Pacific,Lower middle income,False
+KIR,Kiribati,East Asia & Pacific,Lower middle income,True
+KNA,Saint Kitts and Nevis,Latin America & Caribbean,High income,False
+KOR,Republic of Korea,East Asia & Pacific,High income,False
+KWT,Kuwait,Middle East & North Africa,High income,False
+LAO,Lao People's Democratic Republic,East Asia & Pacific,Lower middle income,False
+LBN,Lebanon,Middle East & North Africa,Lower middle income,True
+LBR,Liberia,Sub-Saharan Africa,Low income,False
+LBY,Libya,Middle East & North Africa,Upper middle income,True
+LCA,Saint Lucia,Latin America & Caribbean,Upper middle income,False
+LIE,Liechtenstein,Europe & Central Asia,High income,False
+LKA,Sri Lanka,South Asia,Upper middle income,False
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,False
+LTU,Lithuania,Europe & Central Asia,High income,False
+LUX,Luxembourg,Europe & Central Asia,High income,False
+LVA,Latvia,Europe & Central Asia,High income,False
+MAC,"China, Macao Special Administrative Region",East Asia & Pacific,High income,False
+MAF,Saint-Martin (French part),Latin America & Caribbean,High income,False
+MAR,Morocco,Middle East & North Africa,Lower middle income,False
+MCO,Monaco,Europe & Central Asia,High income,False
+MDA,Republic of Moldova,Europe & Central Asia,Upper middle income,False
+MDG,Madagascar,Sub-Saharan Africa,Low income,False
+MDV,Maldives,South Asia,Upper middle income,False
+MEX,Mexico,Latin America & Caribbean,Upper middle income,False
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,True
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,False
+MLI,Mali,Sub-Saharan Africa,Low income,True
+MLT,Malta,Middle East & North Africa,High income,False
+MMR,Myanmar,East Asia & Pacific,Lower middle income,True
+MNE,Montenegro,Europe & Central Asia,Upper middle income,False
+MNG,Mongolia,East Asia & Pacific,Upper middle income,False
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,False
+MOZ,Mozambique,Sub-Saharan Africa,Low income,True
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,False
+MSR,Montserrat,,,False
+MTQ,Martinique,,,False
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,False
+MWI,Malawi,Sub-Saharan Africa,Low income,False
+MYS,Malaysia,East Asia & Pacific,Upper middle income,False
+MYT,Mayotte,,,False
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,False
+NCL,New Caledonia,East Asia & Pacific,High income,False
+NER,Niger,Sub-Saharan Africa,Low income,True
+NFK,Norfolk Island,,,False
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,True
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,False
+NIU,Niue,,,False
+NLD,Netherlands (Kingdom of the),Europe & Central Asia,High income,False
+NOR,Norway,Europe & Central Asia,High income,False
+NPL,Nepal,South Asia,Lower middle income,False
+NRU,the Republic of Naoero,East Asia & Pacific,High income,False
+NZL,New Zealand,East Asia & Pacific,High income,False
+OMN,Oman,Middle East & North Africa,High income,False
+PAK,Pakistan,Middle East & North Africa,Lower middle income,False
+PAN,Panama,Latin America & Caribbean,High income,False
+PCN,Pitcairn,,,False
+PER,Peru,Latin America & Caribbean,Upper middle income,False
+PHL,Philippines,East Asia & Pacific,Upper middle income,False
+PLW,Palau,East Asia & Pacific,High income,False
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,True
+POL,Poland,Europe & Central Asia,High income,False
+PRI,Puerto Rico,Latin America & Caribbean,High income,False
+PRK,Democratic People's Republic of Korea,East Asia & Pacific,Low income,False
+PRT,Portugal,Europe & Central Asia,High income,False
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,False
+PSE,Palestine,Middle East & North Africa,Lower middle income,True
+PYF,French Polynesia,East Asia & Pacific,High income,False
+QAT,Qatar,Middle East & North Africa,High income,False
+REU,Réunion,,,False
+ROU,Romania,Europe & Central Asia,High income,False
+RUS,Russian Federation,Europe & Central Asia,High income,False
+RWA,Rwanda,Sub-Saharan Africa,Low income,False
+SAU,Saudi Arabia,Middle East & North Africa,High income,False
+SDN,Sudan,Sub-Saharan Africa,Low income,True
+SEN,Senegal,Sub-Saharan Africa,Lower middle income,False
+SGP,Singapore,East Asia & Pacific,High income,False
+SHN,Saint Helena,,,False
+SJM,Svalbard and Jan Mayen Islands,,,False
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,True
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,False
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,False
+SMR,San Marino,Europe & Central Asia,High income,False
+SOM,Somalia,Sub-Saharan Africa,Low income,True
+SPM,Saint Pierre and Miquelon,,,False
+SRB,Serbia,Europe & Central Asia,Upper middle income,False
+SSD,South Sudan,Sub-Saharan Africa,Low income,True
+STP,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,True
+SUR,Suriname,Latin America & Caribbean,Upper middle income,False
+SVK,Slovakia,Europe & Central Asia,High income,False
+SVN,Slovenia,Europe & Central Asia,High income,False
+SWE,Sweden,Europe & Central Asia,High income,False
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,False
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,High income,False
+SYC,Seychelles,Sub-Saharan Africa,High income,False
+SYR,Syrian Arab Republic,Middle East & North Africa,Low income,True
+TCA,Turks and Caicos Islands,Latin America & Caribbean,High income,False
+TCD,Chad,Sub-Saharan Africa,Low income,True
+TGO,Togo,Sub-Saharan Africa,Lower middle income,False
+THA,Thailand,East Asia & Pacific,Upper middle income,False
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,False
+TKL,Tokelau,,,False
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,False
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,True
+TON,Tonga,East Asia & Pacific,Upper middle income,False
+TTO,Trinidad and Tobago,Latin America & Caribbean,High income,False
+TUN,Tunisia,Middle East & North Africa,Lower middle income,False
+TUR,Türkiye,Europe & Central Asia,Upper middle income,False
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,True
+TZA,United Republic of Tanzania,Sub-Saharan Africa,Lower middle income,False
+UGA,Uganda,Sub-Saharan Africa,Low income,False
+UKR,Ukraine,Europe & Central Asia,Upper middle income,True
+URY,Uruguay,Latin America & Caribbean,High income,False
+USA,United States of America,North America,High income,False
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,False
+VAT,Holy See,,,False
+VCT,Saint Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,False
+VEN,Venezuela (Bolivarian Republic of),Latin America & Caribbean,Lower middle income,True
+VGB,British Virgin Islands,Latin America & Caribbean,High income,False
+VIR,United States Virgin Islands,Latin America & Caribbean,High income,False
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,False
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,False
+WLF,Wallis and Futuna Islands,,,False
+WSM,Samoa,East Asia & Pacific,Upper middle income,False
+XDN,Sudan (pre-secession),,,False
+YEM,Yemen,Middle East & North Africa,Low income,True
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,False
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,True
+ZZA,Channel Islands,,,False

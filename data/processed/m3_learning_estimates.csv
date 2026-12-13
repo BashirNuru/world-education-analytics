@@ -1,0 +1,199 @@
+iso3,estimate,name,region,income,status,lo80,hi80,lo90,hi90
+TCD,0.6,Chad,Sub-Saharan Africa,Low income,imputed,0.3,1.1,0.2,1.6
+NER,0.6,Niger,Sub-Saharan Africa,Low income,imputed,0.3,1.2,0.2,1.7
+CIV,0.7,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,observed,,,,
+CAF,0.7,Central African Republic,Sub-Saharan Africa,Low income,imputed,0.3,1.6,0.2,2.1
+MLI,0.8,Mali,Sub-Saharan Africa,Low income,imputed,0.4,1.8,0.3,2.7
+COD,1.0,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,imputed,0.4,2.0,0.3,2.6
+SOM,1.2,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,imputed,0.5,2.4,0.3,3.3
+GIN,1.8,Guinea,Sub-Saharan Africa,Lower middle income,imputed,0.8,3.6,0.6,5.0
+BDI,1.8,Burundi,Sub-Saharan Africa,Low income,imputed,0.8,3.8,0.6,5.0
+AFG,2.2,Afghanistan,Middle East & North Africa,Low income,imputed,1.1,4.3,0.8,6.0
+NGA,2.4,Nigeria,Sub-Saharan Africa,Lower middle income,imputed,1.1,4.6,0.8,6.6
+BFA,2.5,Burkina Faso,Sub-Saharan Africa,Low income,imputed,1.2,5.0,0.9,6.6
+MDG,2.6,Madagascar,Sub-Saharan Africa,Low income,imputed,1.2,5.1,0.9,7.4
+SSD,2.6,South Sudan,Sub-Saharan Africa,Low income,imputed,1.2,6.2,0.6,7.8
+LBR,2.7,Liberia,Sub-Saharan Africa,Low income,imputed,1.1,5.4,0.8,7.4
+GNQ,3.0,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,imputed,1.3,5.7,1.0,8.1
+BEN,3.0,Benin,Sub-Saharan Africa,Lower middle income,imputed,1.3,5.8,1.1,8.1
+MOZ,3.0,Mozambique,Sub-Saharan Africa,Low income,imputed,1.4,6.4,1.0,8.6
+SDN,3.1,Sudan,Sub-Saharan Africa,Low income,imputed,1.5,6.1,1.0,8.2
+CMR,3.1,Cameroon,Sub-Saharan Africa,Lower middle income,imputed,1.5,6.1,1.1,8.0
+SLE,3.3,Sierra Leone,Sub-Saharan Africa,Low income,imputed,1.6,6.5,1.1,8.8
+AGO,3.7,Angola,Sub-Saharan Africa,Lower middle income,imputed,1.8,7.4,1.3,9.8
+PAK,4.2,Pakistan,Middle East & North Africa,Lower middle income,imputed,2.1,8.7,1.6,10.6
+MWI,4.4,Malawi,Sub-Saharan Africa,Low income,imputed,2.0,9.3,1.5,11.7
+YEM,4.5,"Yemen, Rep.",Middle East & North Africa,Low income,imputed,2.2,8.8,1.5,10.8
+COG,4.5,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,imputed,2.2,9.2,1.6,11.2
+TGO,4.6,Togo,Sub-Saharan Africa,Lower middle income,imputed,2.2,8.9,1.6,12.3
+COM,4.7,Comoros,Sub-Saharan Africa,Lower middle income,imputed,2.4,9.7,1.7,13.4
+ETH,4.7,Ethiopia,Sub-Saharan Africa,Low income,imputed,2.3,9.2,1.7,12.4
+HTI,4.9,Haiti,Latin America & Caribbean,Lower middle income,imputed,2.1,9.2,1.6,12.5
+GNB,5.0,Guinea-Bissau,Sub-Saharan Africa,Low income,imputed,2.1,9.9,1.7,14.6
+UGA,5.3,Uganda,Sub-Saharan Africa,Low income,imputed,2.4,10.5,1.8,14.1
+LSO,5.9,Lesotho,Sub-Saharan Africa,Lower middle income,imputed,2.8,11.4,2.2,15.0
+ZWE,6.0,Zimbabwe,Sub-Saharan Africa,Lower middle income,imputed,3.0,11.3,2.1,15.1
+TZA,6.3,Tanzania,Sub-Saharan Africa,Lower middle income,imputed,3.1,12.5,2.1,16.6
+GMB,6.6,"Gambia, The",Sub-Saharan Africa,Low income,imputed,3.2,12.4,2.4,16.1
+IRQ,7.4,Iraq,Middle East & North Africa,Upper middle income,observed,,,,
+MRT,7.5,Mauritania,Sub-Saharan Africa,Lower middle income,imputed,3.7,14.3,2.5,18.1
+RWA,7.7,Rwanda,Sub-Saharan Africa,Low income,observed,,,,
+SEN,7.7,Senegal,Sub-Saharan Africa,Lower middle income,observed,,,,
+GTM,7.9,Guatemala,Latin America & Caribbean,Upper middle income,observed,,,,
+KEN,9.2,Kenya,Sub-Saharan Africa,Lower middle income,observed,,,,
+DOM,9.4,Dominican Republic,Latin America & Caribbean,Upper middle income,observed,,,,
+PRY,9.6,Paraguay,Latin America & Caribbean,Upper middle income,observed,,,,
+SWZ,9.8,Eswatini,Sub-Saharan Africa,Lower middle income,imputed,4.8,18.8,4.0,23.1
+SYR,10.1,Syrian Arab Republic,Middle East & North Africa,Low income,imputed,5.1,18.4,3.7,23.6
+GAB,10.3,Gabon,Sub-Saharan Africa,Upper middle income,imputed,5.1,19.8,3.8,23.7
+BLZ,11.8,Belize,Latin America & Caribbean,Upper middle income,imputed,5.8,21.1,4.8,27.7
+SUR,11.8,Suriname,Latin America & Caribbean,Upper middle income,imputed,6.1,21.5,4.4,27.3
+DJI,12.1,Djibouti,Middle East & North Africa,Lower middle income,imputed,5.9,22.5,4.4,28.8
+MMR,12.2,Myanmar,East Asia & Pacific,Lower middle income,imputed,6.0,22.1,4.9,30.3
+SLV,12.3,El Salvador,Latin America & Caribbean,Upper middle income,observed,,,,
+ERI,13.1,Eritrea,Sub-Saharan Africa,Low income,imputed,6.8,24.4,4.7,29.6
+NIC,13.3,Nicaragua,Latin America & Caribbean,Lower middle income,imputed,6.8,23.7,5.0,30.3
+PNG,13.4,Papua New Guinea,East Asia & Pacific,Lower middle income,imputed,6.5,25.6,5.0,32.3
+NAM,13.5,Namibia,Sub-Saharan Africa,Lower middle income,imputed,6.8,25.3,5.2,31.2
+STP,14.0,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,imputed,7.3,25.7,5.4,31.0
+GHA,14.1,Ghana,Sub-Saharan Africa,Lower middle income,imputed,7.2,25.8,5.6,30.7
+ZMB,15.4,Zambia,Sub-Saharan Africa,Lower middle income,observed,,,,
+HND,15.4,Honduras,Latin America & Caribbean,Lower middle income,observed,,,,
+VEN,15.6,"Venezuela, RB",Latin America & Caribbean,Lower middle income,imputed,7.3,27.2,5.8,34.6
+TLS,16.0,Timor-Leste,East Asia & Pacific,Lower middle income,imputed,8.0,28.6,6.6,36.9
+MAR,16.1,Morocco,Middle East & North Africa,Lower middle income,observed,,,,
+PAN,16.1,Panama,Latin America & Caribbean,High income,observed,,,,
+BGD,16.7,Bangladesh,South Asia,Lower middle income,imputed,8.9,29.4,6.9,35.5
+KIR,16.8,Kiribati,East Asia & Pacific,Lower middle income,imputed,8.4,30.2,7.0,37.9
+IDN,16.9,Indonesia,East Asia & Pacific,Upper middle income,observed,,,,
+PSE,17.0,West Bank and Gaza,Middle East & North Africa,Lower middle income,observed,,,,
+NPL,17.4,Nepal,South Asia,Lower middle income,imputed,9.0,31.1,7.0,36.4
+KHM,18.1,Cambodia,East Asia & Pacific,Lower middle income,observed,,,,
+VUT,18.3,Vanuatu,East Asia & Pacific,Lower middle income,imputed,9.3,32.9,7.0,39.4
+LAO,18.6,Lao PDR,East Asia & Pacific,Lower middle income,imputed,9.5,32.4,7.9,41.3
+TKM,18.7,Turkmenistan,Europe & Central Asia,Upper middle income,imputed,9.6,32.4,7.8,39.3
+KGZ,18.8,Kyrgyz Republic,Europe & Central Asia,Lower middle income,observed,,,,
+DZA,19.0,Algeria,Middle East & North Africa,Upper middle income,observed,,,,
+UZB,19.3,Uzbekistan,Europe & Central Asia,Lower middle income,observed,,,,
+ECU,19.8,Ecuador,Latin America & Caribbean,Upper middle income,observed,,,,
+GUY,20.2,Guyana,Latin America & Caribbean,High income,imputed,10.2,33.6,8.1,41.0
+KWT,20.8,Kuwait,Middle East & North Africa,High income,observed,,,,
+PHL,21.1,Philippines,East Asia & Pacific,Upper middle income,observed,,,,
+SLB,21.4,Solomon Islands,East Asia & Pacific,Lower middle income,imputed,11.6,35.9,8.7,45.7
+WSM,21.8,Samoa,East Asia & Pacific,Upper middle income,imputed,11.5,37.0,9.4,44.5
+BOL,21.9,Bolivia,Latin America & Caribbean,Lower middle income,imputed,11.2,36.6,9.0,44.2
+TJK,23.5,Tajikistan,Europe & Central Asia,Lower middle income,observed,,,,
+BWA,23.9,Botswana,Sub-Saharan Africa,Upper middle income,imputed,13.3,40.6,10.1,46.4
+ZAF,24.0,South Africa,Sub-Saharan Africa,Upper middle income,imputed,13.2,40.0,10.7,46.8
+ARG,24.2,Argentina,Latin America & Caribbean,Upper middle income,observed,,,,
+OMN,24.4,Oman,Middle East & North Africa,High income,observed,,,,
+DMA,25.0,Dominica,Latin America & Caribbean,Upper middle income,imputed,13.4,40.7,10.9,48.7
+TUN,25.2,Tunisia,Middle East & North Africa,Lower middle income,observed,,,,
+JAM,26.2,Jamaica,Latin America & Caribbean,Upper middle income,observed,,,,
+EGY,26.8,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,observed,,,,
+LKA,27.7,Sri Lanka,South Asia,Upper middle income,imputed,15.1,44.0,12.3,52.7
+BRA,28.3,Brazil,Latin America & Caribbean,Upper middle income,observed,,,,
+IRN,28.6,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income,observed,,,,
+LCA,28.6,St. Lucia,Latin America & Caribbean,Upper middle income,imputed,15.9,44.6,13.0,53.2
+COL,29.0,Colombia,Latin America & Caribbean,Upper middle income,observed,,,,
+IND,29.1,India,South Asia,Lower middle income,imputed,16.1,45.7,12.9,53.5
+ATG,29.9,Antigua and Barbuda,Latin America & Caribbean,High income,imputed,16.9,46.3,13.4,54.6
+BTN,29.9,Bhutan,South Asia,Lower middle income,imputed,16.8,48.9,12.6,57.5
+MEX,30.3,Mexico,Latin America & Caribbean,Upper middle income,observed,,,,
+VCT,30.3,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,imputed,16.1,47.0,13.5,55.9
+BHR,30.4,Bahrain,Middle East & North Africa,High income,observed,,,,
+PER,30.5,Peru,Latin America & Caribbean,Upper middle income,observed,,,,
+CRI,30.5,Costa Rica,Latin America & Caribbean,High income,observed,,,,
+LBN,30.6,Lebanon,Middle East & North Africa,Lower middle income,observed,,,,
+GRD,30.6,Grenada,Latin America & Caribbean,Upper middle income,imputed,16.7,47.7,13.6,55.6
+BHS,30.6,"Bahamas, The",Latin America & Caribbean,High income,imputed,17.5,49.0,13.3,54.9
+JOR,30.8,Jordan,Middle East & North Africa,Upper middle income,observed,,,,
+BRB,30.9,Barbados,Latin America & Caribbean,High income,imputed,17.1,47.4,13.9,56.0
+ABW,31.8,Aruba,Latin America & Caribbean,High income,imputed,18.2,48.4,13.6,56.2
+MKD,32.0,North Macedonia,Europe & Central Asia,Upper middle income,observed,,,,
+SAU,32.1,Saudi Arabia,Middle East & North Africa,High income,observed,,,,
+TUV,32.1,Tuvalu,East Asia & Pacific,Upper middle income,imputed,18.0,53.5,13.9,59.9
+TON,32.7,Tonga,East Asia & Pacific,Upper middle income,imputed,18.6,51.3,15.7,58.5
+CPV,33.0,Cabo Verde,Sub-Saharan Africa,Upper middle income,imputed,19.3,51.2,15.3,59.8
+FSM,33.6,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,imputed,18.8,53.5,14.9,63.0
+CUB,33.8,Cuba,Latin America & Caribbean,Upper middle income,imputed,19.2,50.8,15.1,58.9
+MYS,35.0,Malaysia,East Asia & Pacific,Upper middle income,observed,,,,
+KNA,35.4,St. Kitts and Nevis,Latin America & Caribbean,High income,imputed,20.4,52.9,17.6,60.9
+MHL,36.3,Marshall Islands,East Asia & Pacific,Upper middle income,imputed,21.2,54.2,16.6,62.3
+NRU,37.4,Naoero,East Asia & Pacific,High income,imputed,22.1,55.9,17.6,63.9
+TCA,38.3,Turks and Caicos Islands,Latin America & Caribbean,High income,imputed,23.0,55.9,18.9,63.1
+PRI,39.8,Puerto Rico (US),Latin America & Caribbean,High income,imputed,24.1,57.5,19.3,64.2
+FJI,40.3,Fiji,East Asia & Pacific,Upper middle income,imputed,24.4,58.2,19.6,65.4
+THA,40.7,Thailand,East Asia & Pacific,Upper middle income,observed,,,,
+CHL,40.8,Chile,Latin America & Caribbean,High income,observed,,,,
+CYM,41.7,Cayman Islands,Latin America & Caribbean,High income,imputed,25.1,59.3,20.6,66.8
+URY,42.1,Uruguay,Latin America & Caribbean,High income,observed,,,,
+BIH,42.4,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,observed,,,,
+MDV,42.5,Maldives,South Asia,Upper middle income,imputed,25.5,60.2,20.7,67.6
+BGR,42.8,Bulgaria,Europe & Central Asia,High income,observed,,,,
+SYC,43.3,Seychelles,Sub-Saharan Africa,High income,imputed,27.2,62.2,22.5,67.9
+MUS,43.5,Mauritius,Sub-Saharan Africa,Upper middle income,observed,,,,
+MDA,44.2,Moldova,Europe & Central Asia,Upper middle income,observed,,,,
+KAZ,44.3,Kazakhstan,Europe & Central Asia,Upper middle income,observed,,,,
+CYP,44.4,Cyprus,Europe & Central Asia,High income,observed,,,,
+MNE,44.5,Montenegro,Europe & Central Asia,Upper middle income,observed,,,,
+QAT,45.9,Qatar,Middle East & North Africa,High income,observed,,,,
+SRB,47.2,Serbia,Europe & Central Asia,Upper middle income,observed,,,,
+GEO,47.4,Georgia,Europe & Central Asia,Upper middle income,observed,,,,
+TTO,47.7,Trinidad and Tobago,Latin America & Caribbean,High income,observed,,,,
+ROU,48.1,Romania,Europe & Central Asia,High income,observed,,,,
+AZE,48.4,Azerbaijan,Europe & Central Asia,Upper middle income,observed,,,,
+MNG,48.4,Mongolia,East Asia & Pacific,Upper middle income,observed,,,,
+PLW,50.2,Palau,East Asia & Pacific,High income,imputed,32.7,67.9,26.3,73.7
+GRC,50.4,Greece,Europe & Central Asia,High income,observed,,,,
+ARM,50.4,Armenia,Europe & Central Asia,Upper middle income,observed,,,,
+BMU,53.7,Bermuda,North America,High income,imputed,35.5,70.9,28.8,76.2
+UKR,54.0,Ukraine,Europe & Central Asia,Upper middle income,observed,,,,
+ISR,54.1,Israel,Middle East & North Africa,High income,observed,,,,
+BRN,55.2,Brunei Darussalam,East Asia & Pacific,High income,observed,,,,
+ALB,55.4,Albania,Europe & Central Asia,Upper middle income,observed,,,,
+MLT,56.0,Malta,Middle East & North Africa,High income,observed,,,,
+VNM,58.0,Viet Nam,East Asia & Pacific,Upper middle income,observed,,,,
+ARE,60.4,United Arab Emirates,Middle East & North Africa,High income,observed,,,,
+MCO,61.8,Monaco,Europe & Central Asia,High income,imputed,41.9,77.1,34.7,81.8
+NOR,62.0,Norway,Europe & Central Asia,High income,observed,,,,
+ISL,62.0,Iceland,Europe & Central Asia,High income,observed,,,,
+LUX,63.0,Luxembourg,Europe & Central Asia,High income,observed,,,,
+HRV,63.9,Croatia,Europe & Central Asia,High income,observed,,,,
+TUR,64.3,Turkiye,Europe & Central Asia,Upper middle income,observed,,,,
+FRA,64.4,France,Europe & Central Asia,High income,observed,,,,
+PRT,64.8,Portugal,Europe & Central Asia,High income,observed,,,,
+USA,64.8,United States,North America,High income,observed,,,,
+SVN,65.1,Slovenia,Europe & Central Asia,High income,observed,,,,
+SMR,65.4,San Marino,Europe & Central Asia,High income,imputed,47.0,79.8,40.1,84.2
+DEU,65.6,Germany,Europe & Central Asia,High income,observed,,,,
+SWE,66.1,Sweden,Europe & Central Asia,High income,observed,,,,
+HUN,66.4,Hungary,Europe & Central Asia,High income,observed,,,,
+ESP,66.6,Spain,Europe & Central Asia,High income,observed,,,,
+LVA,67.2,Latvia,Europe & Central Asia,High income,observed,,,,
+SVK,67.8,Slovak Republic,Europe & Central Asia,High income,observed,,,,
+AND,67.8,Andorra,Europe & Central Asia,High income,imputed,49.7,81.5,42.8,85.7
+ITA,68.7,Italy,Europe & Central Asia,High income,observed,,,,
+FIN,69.0,Finland,Europe & Central Asia,High income,observed,,,,
+NLD,70.2,Netherlands,Europe & Central Asia,High income,observed,,,,
+BLR,70.6,Belarus,Europe & Central Asia,Upper middle income,observed,,,,
+NZL,70.8,New Zealand,East Asia & Pacific,High income,observed,,,,
+AUS,70.9,Australia,East Asia & Pacific,High income,observed,,,,
+CZE,71.0,Czechia,Europe & Central Asia,High income,observed,,,,
+LTU,71.3,Lithuania,Europe & Central Asia,High income,observed,,,,
+BEL,71.6,Belgium,Europe & Central Asia,High income,observed,,,,
+DNK,71.7,Denmark,Europe & Central Asia,High income,observed,,,,
+AUT,72.2,Austria,Europe & Central Asia,High income,observed,,,,
+GBR,73.6,United Kingdom,Europe & Central Asia,High income,observed,,,,
+CAN,74.0,Canada,North America,High income,observed,,,,
+POL,74.3,Poland,Europe & Central Asia,High income,observed,,,,
+IRL,75.8,Ireland,Europe & Central Asia,High income,observed,,,,
+CHE,76.8,Switzerland,Europe & Central Asia,High income,observed,,,,
+RUS,78.4,Russian Federation,Europe & Central Asia,High income,observed,,,,
+KOR,81.4,"Korea, Rep.",East Asia & Pacific,High income,observed,,,,
+EST,82.8,Estonia,Europe & Central Asia,High income,observed,,,,
+HKG,83.0,"Hong Kong SAR, China",East Asia & Pacific,High income,observed,,,,
+SGP,88.8,Singapore,East Asia & Pacific,High income,observed,,,,
+MAC,90.3,"Macao SAR, China",East Asia & Pacific,High income,observed,,,,
+JPN,91.7,Japan,East Asia & Pacific,High income,observed,,,,
+CHN,96.4,China,East Asia & Pacific,Upper middle income,observed,,,,

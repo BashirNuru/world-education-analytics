@@ -1,0 +1,23 @@
+,Low income,Lower middle income,Upper middle income,High income
+"Completion, primary",0.92,0.979,0.898,0.64
+"Completion, lower-sec",0.92,0.979,0.898,0.64
+"Completion, upper-sec",0.92,0.979,0.915,0.674
+"Out-of-school, primary",0.64,0.936,0.915,0.826
+"Out-of-school, lower-sec",0.64,0.872,0.915,0.791
+"Out-of-school, upper-sec",0.68,0.915,0.915,0.802
+"Min. proficiency reading, primary",0.32,0.574,0.508,0.453
+"Min. proficiency maths, primary",0.32,0.574,0.542,0.512
+"Min. proficiency reading, lower-sec",0.04,0.191,0.559,0.581
+"Min. proficiency maths, lower-sec",0.04,0.234,0.576,0.616
+Education spending % GDP,0.64,0.957,0.898,0.826
+Education % gov. budget,0.72,0.957,0.881,0.802
+Spending per primary pupil,0.12,0.404,0.627,0.616
+"Pupil-teacher ratio, primary",0.88,1.0,0.932,0.802
+"Qualified teachers, primary",0.36,0.404,0.61,0.512
+Pre-primary participation,0.64,0.83,0.915,0.791
+"Repetition, primary",0.68,0.809,0.915,0.733
+Tertiary enrolment,0.68,0.809,0.881,0.814
+Youth literacy,0.76,0.809,0.763,0.302
+"Wealth gap, lower-sec completion",0.68,0.681,0.542,0.116
+GDP per capita (WDI),0.84,0.979,0.983,0.86
+Government effectiveness (WGI),1.0,1.0,1.0,0.86

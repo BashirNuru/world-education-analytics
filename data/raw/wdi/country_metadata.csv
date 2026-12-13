@@ -1,0 +1,297 @@
+iso3,name,wb_region,wb_income,lending,lon,lat
+ABW,Aruba,Latin America & Caribbean ,High income,Not classified,-70.0167,12.5167
+AFE,Africa Eastern and Southern,Aggregates,Aggregates,Aggregates,,
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,69.1761,34.5228
+AFR,Africa,Aggregates,Aggregates,Aggregates,,
+AFW,Africa Western and Central,Aggregates,Aggregates,Aggregates,,
+AGO,Angola,Sub-Saharan Africa ,Lower middle income,IBRD,13.242,-8.81155
+ALB,Albania,Europe & Central Asia,Upper middle income,IBRD,19.8172,41.3317
+AND,Andorra,Europe & Central Asia,High income,Not classified,1.5218,42.5075
+ARB,Arab World,Aggregates,Aggregates,Aggregates,,
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,54.3705,24.4764
+ARG,Argentina,Latin America & Caribbean ,Upper middle income,IBRD,-58.4173,-34.6118
+ARM,Armenia,Europe & Central Asia,Upper middle income,IBRD,44.509,40.1596
+ASM,American Samoa,East Asia & Pacific,High income,Not classified,-170.691,-14.2846
+ATG,Antigua and Barbuda,Latin America & Caribbean ,High income,IBRD,-61.8456,17.1175
+AUS,Australia,East Asia & Pacific,High income,Not classified,149.129,-35.282
+AUT,Austria,Europe & Central Asia,High income,Not classified,16.3798,48.2201
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,IBRD,49.8932,40.3834
+BDI,Burundi,Sub-Saharan Africa ,Low income,IDA,29.3639,-3.3784
+BEA,East Asia & Pacific (IBRD-only countries),Aggregates,Aggregates,Aggregates,,
+BEC,Europe & Central Asia (IBRD-only countries),Aggregates,Aggregates,Aggregates,,
+BEL,Belgium,Europe & Central Asia,High income,Not classified,4.36761,50.8371
+BEN,Benin,Sub-Saharan Africa ,Lower middle income,IDA,2.6323,6.4779
+BFA,Burkina Faso,Sub-Saharan Africa ,Low income,IDA,-1.53395,12.3605
+BGD,Bangladesh,South Asia,Lower middle income,IDA,90.4113,23.7055
+BGR,Bulgaria,Europe & Central Asia,High income,IBRD,23.3238,42.7105
+BHI,IBRD countries classified as high income,Aggregates,Aggregates,Aggregates,,
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,50.5354,26.1921
+BHS,"Bahamas, The",Latin America & Caribbean ,High income,Not classified,-77.339,25.0661
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,IBRD,18.4214,43.8607
+BLA,Latin America & the Caribbean (IBRD-only countries),Aggregates,Aggregates,Aggregates,,
+BLR,Belarus,Europe & Central Asia,Upper middle income,IBRD,27.5766,53.9678
+BLZ,Belize,Latin America & Caribbean ,Upper middle income,Blend,-88.7713,17.2534
+BMN,"Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",Aggregates,Aggregates,Aggregates,,
+BMU,Bermuda,North America,High income,Not classified,-64.706,32.3293
+BOL,Bolivia,Latin America & Caribbean ,Lower middle income,IBRD,-66.1936,-13.9908
+BRA,Brazil,Latin America & Caribbean ,Upper middle income,IBRD,-47.9292,-15.7801
+BRB,Barbados,Latin America & Caribbean ,High income,IBRD,-59.6105,13.0935
+BRN,Brunei Darussalam,East Asia & Pacific,High income,Not classified,114.946,4.94199
+BSS,Sub-Saharan Africa (IBRD-only countries),Aggregates,Aggregates,Aggregates,,
+BTN,Bhutan,South Asia,Lower middle income,IDA,89.6177,27.5768
+BWA,Botswana,Sub-Saharan Africa ,Upper middle income,IBRD,25.9201,-24.6544
+CAA,Sub-Saharan Africa (IFC classification),Aggregates,Aggregates,Aggregates,,
+CAF,Central African Republic,Sub-Saharan Africa ,Low income,IDA,21.6407,5.63056
+CAN,Canada,North America,High income,Not classified,-75.6919,45.4215
+CEA,East Asia and the Pacific (IFC classification),Aggregates,Aggregates,Aggregates,,
+CEB,Central Europe and the Baltics,Aggregates,Aggregates,Aggregates,,
+CEU,Europe and Central Asia (IFC classification),Aggregates,Aggregates,Aggregates,,
+CHE,Switzerland,Europe & Central Asia,High income,Not classified,7.44821,46.948
+CHI,Channel Islands,Europe & Central Asia,High income,Not classified,,
+CHL,Chile,Latin America & Caribbean ,High income,IBRD,-70.6475,-33.475
+CHN,China,East Asia & Pacific,Upper middle income,IBRD,116.286,40.0495
+CIV,Cote d'Ivoire,Sub-Saharan Africa ,Lower middle income,Blend,-4.0305,5.332
+CLA,Latin America and the Caribbean (IFC classification),Aggregates,Aggregates,Aggregates,,
+CME,Middle East and North Africa (IFC classification),Aggregates,Aggregates,Aggregates,,
+CMR,Cameroon,Sub-Saharan Africa ,Lower middle income,Blend,11.5174,3.8721
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa ,Low income,IDA,15.3222,-4.325
+COG,"Congo, Rep.",Sub-Saharan Africa ,Lower middle income,Blend,15.2662,-4.2767
+COL,Colombia,Latin America & Caribbean ,Upper middle income,IBRD,-74.082,4.60987
+COM,Comoros,Sub-Saharan Africa ,Lower middle income,IDA,43.2418,-11.6986
+CPV,Cabo Verde,Sub-Saharan Africa ,Upper middle income,Blend,-23.5087,14.9218
+CRI,Costa Rica,Latin America & Caribbean ,High income,IBRD,-84.0089,9.63701
+CSA,South Asia (IFC classification),Aggregates,Aggregates,Aggregates,,
+CSS,Caribbean small states,Aggregates,Aggregates,Aggregates,,
+CUB,Cuba,Latin America & Caribbean ,Upper middle income,Not classified,-82.3667,23.1333
+CUW,Curacao,Latin America & Caribbean ,High income,Not classified,,
+CYM,Cayman Islands,Latin America & Caribbean ,High income,Not classified,-81.3857,19.3022
+CYP,Cyprus,Europe & Central Asia,High income,Not classified,33.3736,35.1676
+CZE,Czechia,Europe & Central Asia,High income,Not classified,14.4205,50.0878
+DEA,East Asia & Pacific (IDA-eligible countries),Aggregates,Aggregates,Aggregates,,
+DEC,Europe & Central Asia (IDA-eligible countries),Aggregates,Aggregates,Aggregates,,
+DEU,Germany,Europe & Central Asia,High income,Not classified,13.4115,52.5235
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IDA,43.1425,11.5806
+DLA,Latin America & the Caribbean (IDA-eligible countries),Aggregates,Aggregates,Aggregates,,
+DMA,Dominica,Latin America & Caribbean ,Upper middle income,Blend,-61.39,15.2976
+DMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA total)",Aggregates,Aggregates,Aggregates,,
+DNK,Denmark,Europe & Central Asia,High income,Not classified,12.5681,55.6763
+DNS,IDA countries in Sub-Saharan Africa not classified as fragile situations ,Aggregates,Aggregates,Aggregates,,
+DOM,Dominican Republic,Latin America & Caribbean ,Upper middle income,IBRD,-69.8908,18.479
+DSA,South Asia (IDA-eligible countries),Aggregates,Aggregates,Aggregates,,
+DSF,IDA countries in Sub-Saharan Africa classified as fragile situations ,Aggregates,Aggregates,Aggregates,,
+DSS,Sub-Saharan Africa (IDA-eligible countries),Aggregates,Aggregates,Aggregates,,
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,3.05097,36.7397
+EAP,East Asia & Pacific (excluding high income),Aggregates,Aggregates,Aggregates,,
+EAR,Early-demographic dividend,Aggregates,Aggregates,Aggregates,,
+EAS,East Asia & Pacific,Aggregates,Aggregates,Aggregates,,
+ECA,Europe & Central Asia (excluding high income),Aggregates,Aggregates,Aggregates,,
+ECS,Europe & Central Asia,Aggregates,Aggregates,Aggregates,,
+ECU,Ecuador,Latin America & Caribbean ,Upper middle income,IBRD,-78.5243,-0.229498
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,31.2461,30.0982
+EMU,Euro area,Aggregates,Aggregates,Aggregates,,
+ERI,Eritrea,Sub-Saharan Africa ,Low income,IDA,38.9183,15.3315
+ESP,Spain,Europe & Central Asia,High income,Not classified,-3.70327,40.4167
+EST,Estonia,Europe & Central Asia,High income,Not classified,24.7586,59.4392
+ETH,Ethiopia,Sub-Saharan Africa ,Low income,IDA,38.7468,9.02274
+EUU,European Union,Aggregates,Aggregates,Aggregates,,
+FCV,"Fragility, Conflict, and Violence (FCV) situations",Aggregates,Aggregates,Aggregates,,
+FIN,Finland,Europe & Central Asia,High income,Not classified,24.9525,60.1608
+FJI,Fiji,East Asia & Pacific,Upper middle income,Blend,178.399,-18.1149
+FRA,France,Europe & Central Asia,High income,Not classified,2.35097,48.8566
+FRO,Faroe Islands,Europe & Central Asia,High income,Not classified,-6.91181,61.8926
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,IDA,158.185,6.91771
+FXS,"IDA countries classified as fragile situations, excluding Sub-Saharan Africa",Aggregates,Aggregates,Aggregates,,
+GAB,Gabon,Sub-Saharan Africa ,Upper middle income,IBRD,9.45162,0.38832
+GBR,United Kingdom,Europe & Central Asia,High income,Not classified,-0.126236,51.5002
+GEO,Georgia,Europe & Central Asia,Upper middle income,IBRD,44.793,41.71
+GHA,Ghana,Sub-Saharan Africa ,Lower middle income,IDA,-0.20795,5.57045
+GIB,Gibraltar,Europe & Central Asia,High income,Not classified,,
+GIN,Guinea,Sub-Saharan Africa ,Lower middle income,IDA,-13.7,9.51667
+GMB,"Gambia, The",Sub-Saharan Africa ,Low income,IDA,-16.5885,13.4495
+GNB,Guinea-Bissau,Sub-Saharan Africa ,Low income,IDA,-15.1804,11.8037
+GNQ,Equatorial Guinea,Sub-Saharan Africa ,Upper middle income,IBRD,8.7741,3.7523
+GRC,Greece,Europe & Central Asia,High income,Not classified,23.7166,37.9792
+GRD,Grenada,Latin America & Caribbean ,Upper middle income,Blend,-61.7449,12.0653
+GRL,Greenland,Europe & Central Asia,High income,Not classified,-51.7214,64.1836
+GTM,Guatemala,Latin America & Caribbean ,Upper middle income,IBRD,-90.5328,14.6248
+GUM,Guam,East Asia & Pacific,High income,Not classified,144.794,13.4443
+GUY,Guyana,Latin America & Caribbean ,High income,IDA,-58.1548,6.80461
+HIC,High income,Aggregates,Aggregates,Aggregates,,
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,Not classified,114.109,22.3964
+HND,Honduras,Latin America & Caribbean ,Lower middle income,IDA,-87.4667,15.1333
+HPC,Heavily indebted poor countries (HIPC),Aggregates,Aggregates,Aggregates,,
+HRV,Croatia,Europe & Central Asia,High income,IBRD,15.9614,45.8069
+HTI,Haiti,Latin America & Caribbean ,Lower middle income,IDA,-72.3288,18.5392
+HUN,Hungary,Europe & Central Asia,High income,Not classified,19.0408,47.4984
+IBB,"IBRD, including blend",Aggregates,Aggregates,Aggregates,,
+IBD,IBRD only,Aggregates,Aggregates,Aggregates,,
+IBT,IDA & IBRD total,Aggregates,Aggregates,Aggregates,,
+IDA,IDA total,Aggregates,Aggregates,Aggregates,,
+IDB,IDA blend,Aggregates,Aggregates,Aggregates,,
+IDN,Indonesia,East Asia & Pacific,Upper middle income,IBRD,106.83,-6.19752
+IDX,IDA only,Aggregates,Aggregates,Aggregates,,
+IMN,Isle of Man,Europe & Central Asia,High income,Not classified,-4.47928,54.1509
+IND,India,South Asia,Lower middle income,IBRD,77.225,28.6353
+INX,Not classified,Aggregates,Aggregates,Aggregates,,
+IRL,Ireland,Europe & Central Asia,High income,Not classified,-6.26749,53.3441
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,51.4447,35.6878
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,44.394,33.3302
+ISL,Iceland,Europe & Central Asia,High income,Not classified,-21.8952,64.1353
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,35.2035,31.7717
+ITA,Italy,Europe & Central Asia,High income,Not classified,12.4823,41.8955
+JAM,Jamaica,Latin America & Caribbean ,Upper middle income,IBRD,-76.792,17.9927
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,35.9263,31.9497
+JPN,Japan,East Asia & Pacific,High income,Not classified,139.77,35.67
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,IBRD,71.4382,51.1879
+KEN,Kenya,Sub-Saharan Africa ,Lower middle income,Blend,36.8126,-1.27975
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,IDA,74.6057,42.8851
+KHM,Cambodia,East Asia & Pacific,Lower middle income,IDA,104.874,11.5556
+KIR,Kiribati,East Asia & Pacific,Lower middle income,IDA,172.979,1.32905
+KNA,St. Kitts and Nevis,Latin America & Caribbean ,High income,IBRD,-62.7309,17.3
+KOR,"Korea, Rep.",East Asia & Pacific,High income,Not classified,126.957,37.5323
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,47.9824,29.3721
+LAC,Latin America & Caribbean (excluding high income),Aggregates,Aggregates,Aggregates,,
+LAO,Lao PDR,East Asia & Pacific,Lower middle income,IDA,102.177,18.5826
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,35.5134,33.8872
+LBR,Liberia,Sub-Saharan Africa ,Low income,IDA,-10.7957,6.30039
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,13.1072,32.8578
+LCA,St. Lucia,Latin America & Caribbean ,Upper middle income,Blend,-60.9832,14
+LCN,Latin America & Caribbean ,Aggregates,Aggregates,Aggregates,,
+LDC,Least developed countries: UN classification,Aggregates,Aggregates,Aggregates,,
+LIC,Low income,Aggregates,Aggregates,Aggregates,,
+LIE,Liechtenstein,Europe & Central Asia,High income,Not classified,9.52148,47.1411
+LKA,Sri Lanka,South Asia,Upper middle income,IDA,79.8528,6.92148
+LMC,Lower middle income,Aggregates,Aggregates,Aggregates,,
+LMY,Low & middle income,Aggregates,Aggregates,Aggregates,,
+LSO,Lesotho,Sub-Saharan Africa ,Lower middle income,IDA,27.7167,-29.5208
+LTE,Late-demographic dividend,Aggregates,Aggregates,Aggregates,,
+LTU,Lithuania,Europe & Central Asia,High income,Not classified,25.2799,54.6896
+LUX,Luxembourg,Europe & Central Asia,High income,Not classified,6.1296,49.61
+LVA,Latvia,Europe & Central Asia,High income,Not classified,24.1048,56.9465
+MAC,"Macao SAR, China",East Asia & Pacific,High income,Not classified,113.55,22.1667
+MAF,St. Martin (French part),Latin America & Caribbean ,High income,Not classified,,
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,-6.8704,33.9905
+MCO,Monaco,Europe & Central Asia,High income,Not classified,7.41891,43.7325
+MDA,Moldova,Europe & Central Asia,Upper middle income,IBRD,28.8497,47.0167
+MDE,Middle East (developing only),Aggregates,Aggregates,Aggregates,,
+MDG,Madagascar,Sub-Saharan Africa ,Low income,IDA,45.7167,-20.4667
+MDV,Maldives,South Asia,Upper middle income,IDA,73.5109,4.1742
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",Aggregates,Aggregates,Aggregates,,
+MEX,Mexico,Latin America & Caribbean ,Upper middle income,IBRD,-99.1276,19.427
+MHL,Marshall Islands,East Asia & Pacific,Upper middle income,IDA,171.135,7.11046
+MIC,Middle income,Aggregates,Aggregates,Aggregates,,
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,IBRD,21.4361,42.0024
+MLI,Mali,Sub-Saharan Africa ,Low income,IDA,-7.50034,13.5667
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,14.5189,35.9042
+MMR,Myanmar,East Asia & Pacific,Lower middle income,IDA,95.9562,21.914
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",Aggregates,Aggregates,Aggregates,,
+MNE,Montenegro,Europe & Central Asia,Upper middle income,IBRD,19.2595,42.4602
+MNG,Mongolia,East Asia & Pacific,Upper middle income,IBRD,106.937,47.9129
+MNP,Northern Mariana Islands,East Asia & Pacific,High income,Not classified,145.765,15.1935
+MOZ,Mozambique,Sub-Saharan Africa ,Low income,IDA,32.5713,-25.9664
+MRT,Mauritania,Sub-Saharan Africa ,Lower middle income,IDA,-15.9824,18.2367
+MUS,Mauritius,Sub-Saharan Africa ,Upper middle income,IBRD,57.4977,-20.1605
+MWI,Malawi,Sub-Saharan Africa ,Low income,IDA,33.7703,-13.9899
+MYS,Malaysia,East Asia & Pacific,Upper middle income,IBRD,101.684,3.12433
+NAC,North America,Aggregates,Aggregates,Aggregates,,
+NAF,North Africa,Aggregates,Aggregates,Aggregates,,
+NAM,Namibia,Sub-Saharan Africa ,Lower middle income,IBRD,17.0931,-22.5648
+NCL,New Caledonia,East Asia & Pacific,High income,Not classified,166.464,-22.2677
+NER,Niger,Sub-Saharan Africa ,Low income,IDA,2.1073,13.514
+NGA,Nigeria,Sub-Saharan Africa ,Lower middle income,Blend,7.48906,9.05804
+NIC,Nicaragua,Latin America & Caribbean ,Lower middle income,IDA,-86.2734,12.1475
+NLD,Netherlands,Europe & Central Asia,High income,Not classified,4.89095,52.3738
+NOR,Norway,Europe & Central Asia,High income,Not classified,10.7387,59.9138
+NPL,Nepal,South Asia,Lower middle income,IDA,85.3157,27.6939
+NRS,Non-resource rich Sub-Saharan Africa countries,Aggregates,Aggregates,Aggregates,,
+NRU,Naoero,East Asia & Pacific,High income,IBRD,166.920867,-0.5477
+NXS,"IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",Aggregates,Aggregates,Aggregates,,
+NZL,New Zealand,East Asia & Pacific,High income,Not classified,174.776,-41.2865
+OED,OECD members,Aggregates,Aggregates,Aggregates,,
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,58.5874,23.6105
+OSS,Other small states,Aggregates,Aggregates,Aggregates,,
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Blend,72.8,30.5167
+PAN,Panama,Latin America & Caribbean ,High income,IBRD,-79.5188,8.99427
+PER,Peru,Latin America & Caribbean ,Upper middle income,IBRD,-77.0465,-12.0931
+PHL,Philippines,East Asia & Pacific,Upper middle income,IBRD,121.035,14.5515
+PLW,Palau,East Asia & Pacific,High income,IBRD,134.479,7.34194
+PNG,Papua New Guinea,East Asia & Pacific,Lower middle income,Blend,147.194,-9.47357
+POL,Poland,Europe & Central Asia,High income,IBRD,21.02,52.26
+PRE,Pre-demographic dividend,Aggregates,Aggregates,Aggregates,,
+PRI,Puerto Rico (US),Latin America & Caribbean ,High income,Not classified,-66,18.23
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Not classified,125.754,39.0319
+PRT,Portugal,Europe & Central Asia,High income,Not classified,-9.13552,38.7072
+PRY,Paraguay,Latin America & Caribbean ,Upper middle income,IBRD,-57.6362,-25.3005
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Not classified,,
+PSS,Pacific island small states,Aggregates,Aggregates,Aggregates,,
+PST,Post-demographic dividend,Aggregates,Aggregates,Aggregates,,
+PYF,French Polynesia,East Asia & Pacific,High income,Not classified,-149.57,-17.535
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,51.5082,25.2948
+ROU,Romania,Europe & Central Asia,High income,IBRD,26.0979,44.4479
+RRS,Resource rich Sub-Saharan Africa countries,Aggregates,Aggregates,Aggregates,,
+RUS,Russian Federation,Europe & Central Asia,High income,IBRD,37.6176,55.7558
+RWA,Rwanda,Sub-Saharan Africa ,Low income,IDA,30.0587,-1.95325
+SAS,South Asia,Aggregates,Aggregates,Aggregates,,
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,46.6977,24.6748
+SDN,Sudan,Sub-Saharan Africa ,Low income,IDA,32.5363,15.5932
+SEN,Senegal,Sub-Saharan Africa ,Lower middle income,IDA,-17.4734,14.7247
+SGP,Singapore,East Asia & Pacific,High income,Not classified,103.85,1.28941
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,IDA,159.949,-9.42676
+SLE,Sierra Leone,Sub-Saharan Africa ,Low income,IDA,-13.2134,8.4821
+SLV,El Salvador,Latin America & Caribbean ,Upper middle income,IBRD,-89.2073,13.7034
+SMR,San Marino,Europe & Central Asia,High income,Not classified,12.4486,43.9322
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa ,Low income,IDA,45.3254,2.07515
+SRB,Serbia,Europe & Central Asia,Upper middle income,IBRD,20.4656,44.8024
+SSA,Sub-Saharan Africa (excluding high income),Aggregates,Aggregates,Aggregates,,
+SSD,South Sudan,Sub-Saharan Africa ,Low income,IDA,31.6,4.85
+SSF,Sub-Saharan Africa ,Aggregates,Aggregates,Aggregates,,
+SST,Small states,Aggregates,Aggregates,Aggregates,,
+STP,Sao Tome and Principe,Sub-Saharan Africa ,Lower middle income,IDA,6.6071,0.20618
+SUR,Suriname,Latin America & Caribbean ,Upper middle income,Blend,-55.1679,5.8232
+SVK,Slovak Republic,Europe & Central Asia,High income,Not classified,17.1073,48.1484
+SVN,Slovenia,Europe & Central Asia,High income,Not classified,14.5044,46.0546
+SWE,Sweden,Europe & Central Asia,High income,Not classified,18.0645,59.3327
+SWZ,Eswatini,Sub-Saharan Africa ,Lower middle income,Blend,31.4659,-26.5225
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean ,High income,Not classified,,
+SXZ,Sub-Saharan Africa excluding South Africa,Aggregates,Aggregates,Aggregates,,
+SYC,Seychelles,Sub-Saharan Africa ,High income,IBRD,55.4466,-4.6309
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,36.3119,33.5146
+TCA,Turks and Caicos Islands,Latin America & Caribbean ,High income,Not classified,-71.141389,21.4602778
+TCD,Chad,Sub-Saharan Africa ,Low income,IDA,15.0445,12.1048
+TEA,East Asia & Pacific (IDA & IBRD countries),Aggregates,Aggregates,Aggregates,,
+TEC,Europe & Central Asia (IDA & IBRD countries),Aggregates,Aggregates,Aggregates,,
+TGO,Togo,Sub-Saharan Africa ,Lower middle income,IDA,1.2255,6.1228
+THA,Thailand,East Asia & Pacific,Upper middle income,IBRD,100.521,13.7308
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,IDA,68.7864,38.5878
+TKM,Turkmenistan,Europe & Central Asia,Upper middle income,IBRD,58.3794,37.9509
+TLA,Latin America & the Caribbean (IDA & IBRD countries),Aggregates,Aggregates,Aggregates,,
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,Blend,125.567,-8.56667
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",Aggregates,Aggregates,Aggregates,,
+TON,Tonga,East Asia & Pacific,Upper middle income,IDA,-175.216,-21.136
+TSA,South Asia (IDA & IBRD),Aggregates,Aggregates,Aggregates,,
+TSS,Sub-Saharan Africa (IDA & IBRD countries),Aggregates,Aggregates,Aggregates,,
+TTO,Trinidad and Tobago,Latin America & Caribbean ,High income,IBRD,-61.4789,10.6596
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,10.21,36.7899
+TUR,Turkiye,Europe & Central Asia,Upper middle income,IBRD,32.3606,39.7153
+TUV,Tuvalu,East Asia & Pacific,Upper middle income,IDA,179.089567,-8.6314877
+TZA,Tanzania,Sub-Saharan Africa ,Lower middle income,IDA,35.7382,-6.17486
+UGA,Uganda,Sub-Saharan Africa ,Low income,IDA,32.5729,0.314269
+UKR,Ukraine,Europe & Central Asia,Upper middle income,IBRD,30.5038,50.4536
+UMC,Upper middle income,Aggregates,Aggregates,Aggregates,,
+URY,Uruguay,Latin America & Caribbean ,High income,IBRD,-56.0675,-34.8941
+USA,United States,North America,High income,Not classified,-77.032,38.8895
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,Blend,69.269,41.3052
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean ,Upper middle income,Blend,-61.2653,13.2035
+VEN,"Venezuela, RB",Latin America & Caribbean ,Lower middle income,IBRD,-69.8371,9.08165
+VGB,British Virgin Islands,Latin America & Caribbean ,High income,Not classified,-64.623056,18.431389
+VIR,Virgin Islands (U.S.),Latin America & Caribbean ,High income,Not classified,-64.8963,18.3358
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,IBRD,105.825,21.0069
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,IDA,168.321,-17.7404
+WLD,World,Aggregates,Aggregates,Aggregates,,
+WSM,Samoa,East Asia & Pacific,Upper middle income,IDA,-171.752,-13.8314
+XKX,Kosovo,Europe & Central Asia,Upper middle income,IDA,20.926,42.565
+XZN,Sub-Saharan Africa excluding South Africa and Nigeria,Aggregates,Aggregates,Aggregates,,
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,44.2075,15.352
+ZAF,South Africa,Sub-Saharan Africa ,Upper middle income,IBRD,28.1871,-25.746
+ZMB,Zambia,Sub-Saharan Africa ,Lower middle income,IDA,28.2937,-15.3982
+ZWE,Zimbabwe,Sub-Saharan Africa ,Lower middle income,Blend,31.0672,-17.8312

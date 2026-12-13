@@ -1,0 +1,67 @@
+column,source,source_code,description,dtype,fill_rate_2000_2025,countries_with_data_2018plus,share_estimated,min,max
+iso3,metadata,,iso3,str,1.0,217,,,
+name,metadata,,name,str,1.0,217,,,
+region,metadata,,region,str,1.0,217,,,
+income,metadata,,income,str,1.0,217,,,
+fragile,metadata,,fragile,bool,1.0,217,,False,True
+year,metadata,,year,int64,1.0,217,,,
+compl_lsec,UIS,CR.2,"Completion rate, lower secondary education, both sexes (%)",float64,0.309,148,0.0,2.87421989440918,100.0
+compl_lsec_best,derived,,Lower-sec completion: observed (CR.2) else UIS modelled (CR.MOD.2),float64,0.75,177,,2.87421989440918,100.0
+compl_lsec_gpia,UIS,CR.2.GPIA,"Completion rate, lower secondary education, adjusted gender parity index (GPIA)",float64,0.324,154,0.0,0.2521231472492218,1.611182570457458
+compl_lsec_mod,UIS,CR.MOD.2,"Completion rate, lower secondary education, both sexes (modelled data) (%)",float64,0.738,164,0.0,4.360000133514404,100.0
+compl_lsec_q1,UIS,CR.2.Q1,"Completion rate, lower secondary education, poorest quintile, both sexes (%)",float64,0.128,92,0.0,0.0,100.0
+compl_lsec_q5,UIS,CR.2.Q5,"Completion rate, lower secondary education, richest quintile, both sexes (%)",float64,0.127,92,0.0,7.91310977935791,100.0
+compl_lsec_wealth_gap,derived,,"Lower-sec completion, richest minus poorest quintile (pp)",float64,0.127,91,,-2.1035690307617188,79.83712959289551
+compl_prim,UIS,CR.1,"Completion rate, primary education, both sexes (%)",float64,0.272,147,0.0,10.90394020080566,100.0
+compl_prim_best,derived,,Primary completion: observed (CR.1) else UIS modelled (CR.MOD.1),float64,0.765,177,,6.349999904632568,100.0
+compl_prim_gpia,UIS,CR.1.GPIA,"Completion rate, primary education, adjusted gender parity index (GPIA)",float64,0.278,152,0.0,0.4955999851226807,1.417969942092896
+compl_prim_mod,UIS,CR.MOD.1,"Completion rate, primary education, both sexes (modelled data) (%)",float64,0.756,165,0.0,6.349999904632568,100.0
+compl_prim_q1,UIS,CR.1.Q1,"Completion rate, primary education, poorest quintile, both sexes (%)",float64,0.129,93,0.0,0.2231899946928024,100.0
+compl_prim_q5,UIS,CR.1.Q5,"Completion rate, primary education, richest quintile, both sexes (%)",float64,0.127,91,0.0,24.7717399597168,100.0
+compl_prim_wealth_gap,derived,,"Primary completion, richest minus poorest quintile (pp)",float64,0.127,90,,-2.719999999999999,75.75804710388185
+compl_usec,UIS,CR.3,"Completion rate, upper secondary education, both sexes (%)",float64,0.323,157,0.0,0.7799999999999999,99.50507354736328
+compl_usec_best,derived,,Upper-sec completion: observed (CR.3) else UIS modelled (CR.MOD.3),float64,0.751,181,,0.6800000071525574,99.50507354736328
+compl_usec_mod,UIS,CR.MOD.3,"Completion rate, upper secondary education, both sexes (modelled data) (%)",float64,0.738,164,0.0,0.6800000071525574,99.2699966430664
+edu_exp_gdp,UIS,XGDP.FSGOV,Government expenditure on education as a percentage of GDP (%),float64,0.621,185,0.041,0.0,16.7048427
+edu_exp_govshare,UIS,XGOVEXP.IMF,Expenditure on education as a percentage of total government expenditure (%) (UIS calculation),float64,0.608,184,0.041,0.0,44.80179977416992
+electricity_access,WDI,EG.ELC.ACCS.ZS,Access to electricity (%),float64,0.948,215,,0.8,100.0
+exp_per_prim_gdppc,UIS,XUNIT.GDPCAP.1.FSGOV.FFNTR,Initial government funding per primary student as a percentage of GDP per capita,float64,0.342,112,0.052,0.0040199998766184,69.25997161865234
+exp_per_prim_ppp,UIS,XUNIT.PPPCONST.1.FSGOV.FFNTR,"Initial government funding per primary student, constant PPP$",float64,0.335,109,0.049,3.086040019989014,34488.50390625
+fertility,WDI,SP.DYN.TFRT.IN,Fertility rate (births/woman),float64,0.962,217,,0.582,7.829
+gdp_growth,WDI,NY.GDP.MKTP.KD.ZG,gdp_growth,float64,0.949,211,,-54.4020925789353,86.8267484395784
+gdppc_ppp,WDI,NY.GDP.PCAP.PP.KD,"GDP per capita, PPP (2021 $)",float64,0.904,199,,702.850071117661,174569.523171267
+ger_lsec,UIS,GER.2,"Gross enrolment ratio, lower secondary, both sexes (%)",float64,0.705,191,0.349,6.99671,182.49374
+ger_prim,UIS,GER.1,"Gross enrolment ratio, primary, both sexes (%)",float64,0.771,201,0.3,8.592877792,183.9894402
+ger_tert,UIS,GER.5T8,"Gross enrolment ratio for tertiary education, both sexes (%)",float64,0.596,177,0.358,0.1164800003170967,145.7356262207031
+ger_usec,UIS,GER.3,"Gross enrolment ratio, upper secondary, both sexes (%)",float64,0.659,187,0.376,1.9649,198.47118
+gov_effectiveness,WGI,GOV_WGI_GE.EST,Government effectiveness (WGI),float64,0.888,205,,-2.4859321,2.3102153
+harmonized_test_score,WDI,HD.HCI.HLOS,Harmonized test score (HCI),float64,0.107,172,,304.922241210938,581.0
+internet_users,WDI,IT.NET.USER.ZS,Internet users (%),float64,0.868,192,,0.0,100.0
+learning_adjusted_lsec,derived,,Completion (lower-sec) x share reaching min. maths proficiency,float64,0.095,91,,0.2915619899749755,93.64336767680366
+life_exp,WDI,SP.DYN.LE00.IN,life_exp,float64,0.962,217,,14.665,86.497
+lit_adult,UIS,LR.AG15T99,"Adult literacy rate, population 15+ years, both sexes (%)",float64,0.171,123,0.097,14.38000011444092,100.0
+lit_youth,UIS,LR.AG15T24,"Youth literacy rate, population 15-24 years, both sexes (%)",float64,0.199,128,0.017,19.79000091552734,100.0
+log_gdppc,derived,,"log GDP per capita, PPP",float64,0.904,199,,6.555143598962462,12.070078354867922
+log_pop,derived,,Natural log of population,float64,1.0,217,,9.158204617555654,21.10434639375845
+mpl_math_lsec,UIS,MATH.LOWERSEC,"Proportion of students at the end of lower secondary education achieving at least a minimum proficiency level in mathematics, both sexes (%)",float64,0.108,99,0.0,0.73,97.58764888096464
+mpl_math_prim,UIS,MATH.PRIMARY,"Proportion of students at the end of primary education achieving at least a minimum proficiency level in mathematics, both sexes (%)",float64,0.069,111,0.0,0.0,97.79838696157375
+mpl_read_lsec,UIS,READ.LOWERSEC,"Proportion of students at the end of lower secondary education achieving at least a minimum proficiency level in reading, both sexes (%)",float64,0.102,93,0.0,3.85,95.18985569450706
+mpl_read_prim,UIS,READ.PRIMARY,"Proportion of students at the end of primary education achieving at least a minimum proficiency level in reading, both sexes (%)",float64,0.059,104,0.0,1.7,99.5501695558643
+oos_count_1t3,UIS,OFST.1T3.CP,"Out-of-school children, adolescents and youth of primary and secondary school age, both sexes (number)",float64,0.49,179,0.492,59.32469464,57024074.0
+oos_lsec,UIS,ROFST.2.CP,"Out-of-school rate for adolescents of lower secondary school age, both sexes (%)",float64,0.504,179,0.468,0.0003100000030827,88.37631225585938
+oos_lsec_mod,UIS,ROFST.MOD.2,"Out-of-school rate for adolescents of lower secondary school age, both sexes (modelled data) (%)",float64,0.926,201,0.0,0.0,86.80000305175781
+oos_prim,UIS,ROFST.1.CP,"Out-of-school rate for children of primary school age, both sexes (%)",float64,0.605,185,0.444,0.0,73.28083801269531
+oos_prim_mod,UIS,ROFST.MOD.1,"Out-of-school rate for children of primary school age, both sexes (modelled data) (%)",float64,0.926,201,0.0,0.0,76.9000015258789
+oos_usec,UIS,ROFST.3.CP,"Out-of-school rate for youth of upper secondary school age, both sexes (%)",float64,0.519,183,0.48,0.0262199994176626,96.21800231933594
+oos_usec_mod,UIS,ROFST.MOD.3,"Out-of-school rate for youth of upper secondary school age, both sexes (modelled data) (%)",float64,0.926,201,0.0,0.0,95.0
+pop_0_14_share,WDI,SP.POP.0014.TO.ZS,Population aged 0-14 (%),float64,1.0,217,,10.2044670479846,50.2402911285679
+population,WDI,SP.POP.TOTL,population,float64,1.0,217,,9492.0,1463865525.0
+poverty_215,WDI,SI.POV.DDAY,poverty_215,float64,0.331,134,,0.0,94.9
+preprim_participation,UIS,NERA.AGM1.CP,"Adjusted net enrolment rate, one year before the official primary entry age, both sexes (%)",float64,0.497,177,0.459,2.221849918365479,100.0
+ptr_lsec,UIS,PTRHC.2,"Pupil-teacher ratio, headcount, lower secondary education",float64,0.426,142,0.08,3.621043627,133.5
+ptr_prim,UIS,PTRHC.1,"Pupil-teacher ratio, headcount, primary education",float64,0.672,193,0.039,4.435050010681152,112.1204681396484
+qual_teach_prim,UIS,QUTPIS6.1,"Percentage of teachers in primary education with at least the minimum academic qualification required (ISCED level 6), both sexes (%)",float64,0.104,108,0.003,0.0,100.0
+repeat_prim,UIS,REPR.1.CP,"Repetition rate in primary education (all grades), both sexes (%)",float64,0.543,172,0.034,0.0,38.10967
+sle_1t3,UIS,SLE.1T3,"School life expectancy, primary and secondary, both sexes (years)",float64,0.656,182,0.486,1.10445,18.04518585
+u5_mortality,WDI,SH.DYN.MORT,"Under-5 mortality (per 1,000)",float64,0.868,196,,1.3,489.3
+urban_share,WDI,SP.URB.TOTL.IN.ZS,Urban population (%),float64,1.0,217,,8.04381449833197,100.0
