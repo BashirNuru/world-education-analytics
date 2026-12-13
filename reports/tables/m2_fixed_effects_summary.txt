@@ -1,0 +1,37 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:        compl_lsec_best   R-squared:                        0.1825
+Estimator:                   PanelOLS   R-squared (Between):              0.7412
+No. Observations:                1889   R-squared (Within):               0.4192
+Date:                Sun, Dec 13 2026   R-squared (Overall):              0.7471
+Time:                        11:23:45   Log-likelihood                   -5213.3
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      54.728
+Entities:                         146   P-value                           0.0000
+Avg Obs:                       12.938   Distribution:                  F(7,1716)
+Min Obs:                       1.0000                                           
+Max Obs:                       21.000   F-statistic (robust):             7.6655
+                                        P-value                           0.0000
+Time periods:                      21   Distribution:                  F(7,1716)
+Avg Obs:                       89.952                                           
+Min Obs:                       52.000                                           
+Max Obs:                       121.00                                           
+                                                                                
+                                    Parameter Estimates                                     
+============================================================================================
+                          Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------------------
+L3_log_gdppc                 0.9822     2.3197     0.4234     0.6721     -3.5676      5.5320
+L3_edu_exp_gdp               0.1512     0.2419     0.6250     0.5321     -0.3232      0.6255
+L3_ptr_prim                 -0.2111     0.0997    -2.1172     0.0344     -0.4067     -0.0155
+L3_preprim_participation     0.0239     0.0221     1.0824     0.2792     -0.0194      0.0673
+L3_gov_effectiveness         1.2537     1.2751     0.9832     0.3257     -1.2472      3.7546
+L3_u5_mortality             -0.0782     0.0615    -1.2729     0.2032     -0.1988      0.0423
+L3_urban_share               0.6142     0.1579     3.8898     0.0001      0.3045      0.9238
+============================================================================================
+
+F-test for Poolability: 97.337
+P-value: 0.0000
+Distribution: F(165,1716)
+
+Included effects: Entity, Time

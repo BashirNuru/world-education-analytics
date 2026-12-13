@@ -1,0 +1,485 @@
+level,iso3,c2025,c2030,lo80,hi80,lo90,hi90,method,name,region,income
+prim,AFG,55.44,59.33,57.45,62.59,55.41,63.83,logit_trend,Afghanistan,Middle East & North Africa,Low income
+prim,AGO,65.19,70.04,68.39,72.83,66.57,73.87,logit_trend,Angola,Sub-Saharan Africa,Lower middle income
+prim,ALB,97.43,97.46,97.26,97.78,97.03,97.89,logit_trend,Albania,Europe & Central Asia,Upper middle income
+prim,ARG,96.67,96.97,96.73,97.34,96.46,97.48,logit_trend,Argentina,Latin America & Caribbean,Upper middle income
+prim,ARM,99.46,99.5,99.46,99.56,99.41,99.59,logit_trend,Armenia,Europe & Central Asia,Upper middle income
+prim,AUS,99.51,99.57,99.46,99.56,99.41,99.59,logit_trend,Australia,East Asia & Pacific,High income
+prim,AUT,99.97,99.5,99.46,99.56,99.41,99.59,logit_trend,Austria,Europe & Central Asia,High income
+prim,AZE,98.42,98.56,98.44,98.74,98.31,98.8,logit_trend,Azerbaijan,Europe & Central Asia,Upper middle income
+prim,BDI,60.45,68.26,66.56,71.15,64.69,72.23,logit_trend,Burundi,Sub-Saharan Africa,Low income
+prim,BEL,98.94,99.1,99.03,99.22,98.95,99.26,logit_trend,Belgium,Europe & Central Asia,High income
+prim,BEN,70.1,76.08,74.65,78.49,73.05,79.38,logit_trend,Benin,Sub-Saharan Africa,Lower middle income
+prim,BFA,72.16,80.8,79.57,82.84,78.19,83.58,logit_trend,Burkina Faso,Sub-Saharan Africa,Low income
+prim,BGD,90.75,94.11,93.67,94.83,93.16,95.08,logit_trend,Bangladesh,South Asia,Lower middle income
+prim,BGR,99.13,99.22,99.16,99.32,99.09,99.36,logit_trend,Bulgaria,Europe & Central Asia,High income
+prim,BIH,99.78,99.5,99.46,99.56,99.41,99.59,logit_trend,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income
+prim,BLR,99.79,99.5,99.46,99.56,99.41,99.59,logit_trend,Belarus,Europe & Central Asia,Upper middle income
+prim,BOL,98.47,98.94,98.86,99.07,98.76,99.12,logit_trend,Bolivia,Latin America & Caribbean,Lower middle income
+prim,BRA,92.96,94.71,94.31,95.35,93.84,95.58,logit_trend,Brazil,Latin America & Caribbean,Upper middle income
+prim,BRB,99.45,99.49,99.45,99.55,99.4,99.58,logit_trend,Barbados,Latin America & Caribbean,High income
+prim,BTN,93.56,96.69,96.44,97.1,96.14,97.25,logit_trend,Bhutan,South Asia,Lower middle income
+prim,BWA,99.02,99.52,99.46,99.56,99.41,99.59,logit_trend,Botswana,Sub-Saharan Africa,Upper middle income
+prim,CAF,30.82,32.34,30.67,35.41,28.94,36.64,logit_trend,Central African Republic,Sub-Saharan Africa,Low income
+prim,CAN,99.9,99.5,99.46,99.56,99.41,99.59,logit_trend,Canada,North America,High income
+prim,CHE,99.76,99.5,99.46,99.56,99.41,99.59,logit_trend,Switzerland,Europe & Central Asia,High income
+prim,CHL,97.43,97.23,97.01,97.58,96.76,97.7,logit_trend,Chile,Latin America & Caribbean,High income
+prim,CHN,99.02,99.41,99.36,99.48,99.3,99.51,logit_trend,China,East Asia & Pacific,Upper middle income
+prim,CIV,78.79,87.28,86.39,88.72,85.39,89.24,logit_trend,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income
+prim,CMR,77.78,80.0,78.73,82.1,77.31,82.87,logit_trend,Cameroon,Sub-Saharan Africa,Lower middle income
+prim,COD,68.44,73.36,71.82,75.95,70.11,76.91,logit_trend,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income
+prim,COG,93.86,96.68,96.42,97.09,96.12,97.24,logit_trend,"Congo, Rep.",Sub-Saharan Africa,Lower middle income
+prim,COL,95.48,96.63,96.37,97.05,96.07,97.2,logit_trend,Colombia,Latin America & Caribbean,Upper middle income
+prim,COM,86.1,90.16,89.45,91.31,88.64,91.72,logit_trend,Comoros,Sub-Saharan Africa,Lower middle income
+prim,CRI,98.94,99.49,99.45,99.56,99.41,99.58,logit_trend,Costa Rica,Latin America & Caribbean,High income
+prim,CUB,99.5,99.61,99.46,99.56,99.41,99.59,logit_trend,Cuba,Latin America & Caribbean,Upper middle income
+prim,CYP,99.0,99.06,98.99,99.18,98.9,99.22,logit_trend,Cyprus,Europe & Central Asia,High income
+prim,CZE,99.9,99.5,99.46,99.56,99.41,99.59,logit_trend,Czechia,Europe & Central Asia,High income
+prim,DEU,100.0,99.5,99.46,99.56,99.41,99.59,logit_trend,Germany,Europe & Central Asia,High income
+prim,DJI,89.39,92.1,91.52,93.04,90.85,93.38,logit_trend,Djibouti,Middle East & North Africa,Lower middle income
+prim,DNK,99.92,99.5,99.46,99.56,99.41,99.59,logit_trend,Denmark,Europe & Central Asia,High income
+prim,DOM,96.11,97.49,97.3,97.81,97.07,97.92,logit_trend,Dominican Republic,Latin America & Caribbean,Upper middle income
+prim,DZA,96.52,97.34,97.13,97.67,96.89,97.79,logit_trend,Algeria,Middle East & North Africa,Upper middle income
+prim,ECU,99.5,99.85,99.46,99.56,99.41,99.59,logit_trend,Ecuador,Latin America & Caribbean,Upper middle income
+prim,EGY,96.35,97.47,97.27,97.79,97.04,97.9,logit_trend,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income
+prim,ESP,98.61,98.69,98.58,98.85,98.46,98.91,logit_trend,Spain,Europe & Central Asia,High income
+prim,EST,99.51,99.52,99.46,99.56,99.41,99.59,logit_trend,Estonia,Europe & Central Asia,High income
+prim,ETH,64.57,71.83,70.24,74.52,68.47,75.51,logit_trend,Ethiopia,Sub-Saharan Africa,Low income
+prim,FIN,99.68,99.5,99.46,99.56,99.41,99.59,logit_trend,Finland,Europe & Central Asia,High income
+prim,FJI,98.92,99.19,99.13,99.3,99.05,99.33,logit_trend,Fiji,East Asia & Pacific,Upper middle income
+prim,FRA,99.58,99.51,99.46,99.56,99.41,99.59,logit_trend,France,Europe & Central Asia,High income
+prim,GAB,74.25,77.21,75.82,79.53,74.27,80.39,logit_trend,Gabon,Sub-Saharan Africa,Upper middle income
+prim,GBR,99.88,99.5,99.46,99.56,99.41,99.59,logit_trend,United Kingdom,Europe & Central Asia,High income
+prim,GEO,99.79,99.5,99.46,99.56,99.41,99.59,logit_trend,Georgia,Europe & Central Asia,Upper middle income
+prim,GHA,79.09,81.84,80.66,83.79,79.33,84.5,logit_trend,Ghana,Sub-Saharan Africa,Lower middle income
+prim,GIN,60.97,68.65,66.97,71.53,65.11,72.6,logit_trend,Guinea,Sub-Saharan Africa,Lower middle income
+prim,GMB,74.78,78.98,77.67,81.17,76.2,81.97,logit_trend,"Gambia, The",Sub-Saharan Africa,Low income
+prim,GNB,30.5,34.03,32.32,37.17,30.53,38.42,logit_trend,Guinea-Bissau,Sub-Saharan Africa,Low income
+prim,GNQ,73.56,76.28,74.85,78.67,73.26,79.55,logit_trend,Equatorial Guinea,Sub-Saharan Africa,Upper middle income
+prim,GRC,99.33,99.38,99.33,99.46,99.28,99.49,logit_trend,Greece,Europe & Central Asia,High income
+prim,GTM,87.05,90.15,89.44,91.3,88.63,91.71,logit_trend,Guatemala,Latin America & Caribbean,Upper middle income
+prim,GUY,99.22,99.54,99.46,99.56,99.41,99.59,logit_trend,Guyana,Latin America & Caribbean,High income
+prim,HND,89.57,92.35,91.78,93.26,91.14,93.59,logit_trend,Honduras,Latin America & Caribbean,Lower middle income
+prim,HRV,99.76,99.5,99.46,99.56,99.41,99.59,logit_trend,Croatia,Europe & Central Asia,High income
+prim,HTI,50.51,55.0,53.08,58.37,51.01,59.66,logit_trend,Haiti,Latin America & Caribbean,Lower middle income
+prim,HUN,99.15,99.19,99.12,99.29,99.05,99.33,logit_trend,Hungary,Europe & Central Asia,High income
+prim,IDN,98.89,99.37,99.32,99.45,99.26,99.48,logit_trend,Indonesia,East Asia & Pacific,Upper middle income
+prim,IND,96.53,97.92,97.75,98.18,97.57,98.27,logit_trend,India,South Asia,Lower middle income
+prim,IRL,99.8,99.5,99.46,99.56,99.41,99.59,logit_trend,Ireland,Europe & Central Asia,High income
+prim,IRN,96.74,97.53,97.34,97.84,97.11,97.95,logit_trend,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income
+prim,IRQ,83.27,87.29,86.41,88.74,85.41,89.26,logit_trend,Iraq,Middle East & North Africa,Upper middle income
+prim,ISL,97.43,97.5,97.3,97.81,97.08,97.92,logit_trend,Iceland,Europe & Central Asia,High income
+prim,ISR,100.0,99.5,99.46,99.56,99.41,99.59,logit_trend,Israel,Middle East & North Africa,High income
+prim,ITA,99.93,99.5,99.46,99.56,99.41,99.59,logit_trend,Italy,Europe & Central Asia,High income
+prim,JAM,99.37,99.46,99.41,99.53,99.36,99.55,logit_trend,Jamaica,Latin America & Caribbean,Upper middle income
+prim,JOR,98.53,98.8,98.7,98.95,98.59,99.01,logit_trend,Jordan,Middle East & North Africa,Upper middle income
+prim,JPN,100.0,99.5,99.46,99.56,99.41,99.59,logit_trend,Japan,East Asia & Pacific,High income
+prim,KAZ,99.69,99.5,99.46,99.56,99.41,99.59,logit_trend,Kazakhstan,Europe & Central Asia,Upper middle income
+prim,KEN,88.36,92.94,92.42,93.79,91.82,94.09,logit_trend,Kenya,Sub-Saharan Africa,Lower middle income
+prim,KGZ,99.4,99.45,99.41,99.52,99.36,99.55,logit_trend,Kyrgyz Republic,Europe & Central Asia,Lower middle income
+prim,KHM,82.73,87.17,86.28,88.63,85.27,89.16,logit_trend,Cambodia,East Asia & Pacific,Lower middle income
+prim,KIR,94.39,94.72,94.32,95.37,93.86,95.6,logit_trend,Kiribati,East Asia & Pacific,Lower middle income
+prim,KOR,100.0,99.5,99.46,99.56,99.41,99.59,logit_trend,"Korea, Rep.",East Asia & Pacific,High income
+prim,LAO,70.14,73.59,72.07,76.17,70.37,77.13,logit_trend,Lao PDR,East Asia & Pacific,Lower middle income
+prim,LBR,29.84,30.47,28.86,33.45,27.19,34.65,logit_trend,Liberia,Sub-Saharan Africa,Low income
+prim,LCA,99.58,99.6,99.46,99.56,99.41,99.59,logit_trend,St. Lucia,Latin America & Caribbean,Upper middle income
+prim,LSO,79.78,85.04,84.03,86.7,82.88,87.3,logit_trend,Lesotho,Sub-Saharan Africa,Lower middle income
+prim,LTU,99.66,99.5,99.46,99.56,99.41,99.59,logit_trend,Lithuania,Europe & Central Asia,High income
+prim,LUX,98.62,98.7,98.6,98.87,98.48,98.92,logit_trend,Luxembourg,Europe & Central Asia,High income
+prim,LVA,99.6,99.5,99.46,99.56,99.41,99.59,logit_trend,Latvia,Europe & Central Asia,High income
+prim,MAR,84.61,88.46,87.65,89.79,86.72,90.27,logit_trend,Morocco,Middle East & North Africa,Lower middle income
+prim,MDA,98.85,98.91,98.82,99.05,98.72,99.1,logit_trend,Moldova,Europe & Central Asia,Upper middle income
+prim,MDG,54.01,56.88,54.98,60.21,52.92,61.48,logit_trend,Madagascar,Sub-Saharan Africa,Low income
+prim,MDV,99.36,99.67,99.46,99.56,99.41,99.59,logit_trend,Maldives,South Asia,Upper middle income
+prim,MEX,98.16,98.7,98.59,98.86,98.48,98.92,logit_trend,Mexico,Latin America & Caribbean,Upper middle income
+prim,MKD,99.52,99.63,99.46,99.56,99.41,99.59,logit_trend,North Macedonia,Europe & Central Asia,Upper middle income
+prim,MLI,50.01,53.23,51.3,56.62,49.23,57.93,logit_trend,Mali,Sub-Saharan Africa,Low income
+prim,MLT,98.14,98.2,98.06,98.43,97.9,98.51,logit_trend,Malta,Middle East & North Africa,High income
+prim,MMR,89.8,93.49,93.0,94.28,92.44,94.56,logit_trend,Myanmar,East Asia & Pacific,Lower middle income
+prim,MNE,98.89,98.99,98.91,99.12,98.82,99.16,logit_trend,Montenegro,Europe & Central Asia,Upper middle income
+prim,MNG,99.71,99.72,99.46,99.56,99.41,99.59,logit_trend,Mongolia,East Asia & Pacific,Upper middle income
+prim,MOZ,53.52,64.65,62.86,67.71,60.9,68.87,logit_trend,Mozambique,Sub-Saharan Africa,Low income
+prim,MRT,51.76,54.55,52.63,57.92,50.56,59.22,logit_trend,Mauritania,Sub-Saharan Africa,Lower middle income
+prim,MUS,99.89,99.5,99.46,99.56,99.41,99.59,logit_trend,Mauritius,Sub-Saharan Africa,Upper middle income
+prim,MWI,57.71,62.46,60.63,65.62,58.64,66.81,logit_trend,Malawi,Sub-Saharan Africa,Low income
+prim,MYS,99.83,99.56,99.46,99.56,99.41,99.59,logit_trend,Malaysia,East Asia & Pacific,Upper middle income
+prim,NAM,86.26,88.74,87.95,90.04,87.04,90.51,logit_trend,Namibia,Sub-Saharan Africa,Lower middle income
+prim,NER,77.54,88.11,87.28,89.47,86.33,89.96,logit_trend,Niger,Sub-Saharan Africa,Low income
+prim,NGA,76.79,78.24,76.9,80.49,75.39,81.31,logit_trend,Nigeria,Sub-Saharan Africa,Lower middle income
+prim,NIC,77.73,80.72,79.49,82.76,78.1,83.51,logit_trend,Nicaragua,Latin America & Caribbean,Lower middle income
+prim,NLD,99.79,99.5,99.46,99.56,99.41,99.59,logit_trend,Netherlands,Europe & Central Asia,High income
+prim,NOR,99.78,99.5,99.46,99.56,99.41,99.59,logit_trend,Norway,Europe & Central Asia,High income
+prim,NPL,90.83,95.02,94.64,95.63,94.2,95.85,logit_trend,Nepal,South Asia,Lower middle income
+prim,NRU,89.15,89.61,88.87,90.82,88.02,91.25,logit_trend,Naoero,East Asia & Pacific,High income
+prim,PAK,59.46,63.36,61.55,66.48,59.57,67.66,logit_trend,Pakistan,Middle East & North Africa,Lower middle income
+prim,PAN,95.14,95.77,95.45,96.29,95.07,96.48,logit_trend,Panama,Latin America & Caribbean,High income
+prim,PER,98.1,98.84,98.75,98.99,98.64,99.04,logit_trend,Peru,Latin America & Caribbean,Upper middle income
+prim,PHL,96.18,97.64,97.45,97.93,97.24,98.04,logit_trend,Philippines,East Asia & Pacific,Upper middle income
+prim,PNG,65.98,68.4,66.7,71.28,64.84,72.36,logit_trend,Papua New Guinea,East Asia & Pacific,Lower middle income
+prim,POL,99.67,99.5,99.46,99.56,99.41,99.59,logit_trend,Poland,Europe & Central Asia,High income
+prim,PRT,99.48,99.54,99.46,99.56,99.41,99.59,logit_trend,Portugal,Europe & Central Asia,High income
+prim,PRY,94.94,96.12,95.82,96.6,95.47,96.77,logit_trend,Paraguay,Latin America & Caribbean,Upper middle income
+prim,PSE,99.64,99.6,99.46,99.56,99.41,99.59,logit_trend,West Bank and Gaza,Middle East & North Africa,Lower middle income
+prim,QAT,100.0,99.54,99.46,99.56,99.41,99.59,logit_trend,Qatar,Middle East & North Africa,High income
+prim,ROU,99.07,99.11,99.04,99.23,98.96,99.27,logit_trend,Romania,Europe & Central Asia,High income
+prim,RUS,99.74,99.5,99.46,99.56,99.41,99.59,logit_trend,Russian Federation,Europe & Central Asia,High income
+prim,RWA,71.86,82.78,81.65,84.64,80.37,85.32,logit_trend,Rwanda,Sub-Saharan Africa,Low income
+prim,SDN,75.64,78.25,76.91,80.49,75.4,81.32,logit_trend,Sudan,Sub-Saharan Africa,Low income
+prim,SEN,65.66,73.63,72.1,76.2,70.4,77.15,logit_trend,Senegal,Sub-Saharan Africa,Lower middle income
+prim,SLE,68.81,72.57,71.0,75.21,69.26,76.19,logit_trend,Sierra Leone,Sub-Saharan Africa,Low income
+prim,SLV,93.71,95.58,95.24,96.12,94.85,96.32,logit_trend,El Salvador,Latin America & Caribbean,Upper middle income
+prim,SOM,28.75,30.19,28.59,33.16,26.92,34.35,logit_trend,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income
+prim,SRB,99.66,99.5,99.46,99.56,99.41,99.59,logit_trend,Serbia,Europe & Central Asia,Upper middle income
+prim,SSD,7.94,8.38,7.8,9.49,7.23,9.96,logit_trend,South Sudan,Sub-Saharan Africa,Low income
+prim,STP,93.71,96.08,95.77,96.56,95.43,96.73,logit_trend,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income
+prim,SUR,91.29,92.72,92.18,93.6,91.57,93.91,logit_trend,Suriname,Latin America & Caribbean,Upper middle income
+prim,SVK,99.81,99.5,99.46,99.56,99.41,99.59,logit_trend,Slovak Republic,Europe & Central Asia,High income
+prim,SVN,99.51,99.53,99.46,99.56,99.41,99.59,logit_trend,Slovenia,Europe & Central Asia,High income
+prim,SWE,99.95,99.5,99.46,99.56,99.41,99.59,logit_trend,Sweden,Europe & Central Asia,High income
+prim,SWZ,82.51,85.92,84.96,87.5,83.87,88.07,logit_trend,Eswatini,Sub-Saharan Africa,Lower middle income
+prim,SYR,98.12,98.57,98.45,98.75,98.32,98.81,logit_trend,Syrian Arab Republic,Middle East & North Africa,Low income
+prim,TCD,37.84,42.99,41.11,46.38,39.12,47.71,logit_trend,Chad,Sub-Saharan Africa,Low income
+prim,TGO,87.83,92.29,91.72,93.21,91.07,93.54,logit_trend,Togo,Sub-Saharan Africa,Lower middle income
+prim,THA,99.22,99.51,99.46,99.56,99.41,99.59,logit_trend,Thailand,East Asia & Pacific,Upper middle income
+prim,TJK,98.82,99.01,98.93,99.13,98.84,99.18,logit_trend,Tajikistan,Europe & Central Asia,Lower middle income
+prim,TKM,99.81,99.5,99.46,99.56,99.41,99.59,logit_trend,Turkmenistan,Europe & Central Asia,Upper middle income
+prim,TLS,82.07,86.19,85.24,87.74,84.17,88.3,logit_trend,Timor-Leste,East Asia & Pacific,Lower middle income
+prim,TON,98.42,98.55,98.44,98.74,98.31,98.8,logit_trend,Tonga,East Asia & Pacific,Upper middle income
+prim,TTO,98.04,98.52,98.4,98.7,98.26,98.77,logit_trend,Trinidad and Tobago,Latin America & Caribbean,High income
+prim,TUN,96.93,98.05,97.9,98.3,97.72,98.38,logit_trend,Tunisia,Middle East & North Africa,Lower middle income
+prim,TUR,98.04,98.7,98.59,98.86,98.47,98.92,logit_trend,Turkiye,Europe & Central Asia,Upper middle income
+prim,TUV,98.77,98.9,98.82,99.04,98.72,99.09,logit_trend,Tuvalu,East Asia & Pacific,Upper middle income
+prim,TZA,75.72,76.69,75.28,79.05,73.71,79.92,logit_trend,Tanzania,Sub-Saharan Africa,Lower middle income
+prim,UGA,30.4,28.44,26.9,31.31,25.3,32.47,logit_trend,Uganda,Sub-Saharan Africa,Low income
+prim,UKR,99.56,99.5,99.46,99.56,99.41,99.59,logit_trend,Ukraine,Europe & Central Asia,Upper middle income
+prim,URY,97.93,98.16,98.01,98.39,97.85,98.47,logit_trend,Uruguay,Latin America & Caribbean,High income
+prim,USA,99.99,99.5,99.46,99.56,99.41,99.59,logit_trend,United States,North America,High income
+prim,UZB,99.8,99.5,99.46,99.56,99.41,99.59,logit_trend,Uzbekistan,Europe & Central Asia,Lower middle income
+prim,VEN,88.04,88.68,87.88,89.98,86.97,90.45,logit_trend,"Venezuela, RB",Latin America & Caribbean,Lower middle income
+prim,VNM,98.62,99.3,99.25,99.39,99.18,99.42,logit_trend,Viet Nam,East Asia & Pacific,Upper middle income
+prim,VUT,79.77,80.4,79.16,82.47,77.75,83.23,logit_trend,Vanuatu,East Asia & Pacific,Lower middle income
+prim,WSM,98.53,98.7,98.6,98.87,98.48,98.92,logit_trend,Samoa,East Asia & Pacific,Upper middle income
+prim,YEM,74.77,78.78,77.46,80.98,75.97,81.78,logit_trend,"Yemen, Rep.",Middle East & North Africa,Low income
+prim,ZAF,97.11,97.95,97.79,98.21,97.6,98.3,logit_trend,South Africa,Sub-Saharan Africa,Upper middle income
+prim,ZMB,67.4,67.59,65.87,70.52,63.99,71.61,logit_trend,Zambia,Sub-Saharan Africa,Lower middle income
+prim,ZWE,86.86,87.62,86.76,89.03,85.78,89.54,logit_trend,Zimbabwe,Sub-Saharan Africa,Lower middle income
+lsec,AGO,42.38,44.7,41.89,49.29,40.92,51.81,convergence,Angola,Sub-Saharan Africa,Lower middle income
+lsec,ALB,96.9,97.28,96.96,97.72,96.84,97.94,convergence,Albania,Europe & Central Asia,Upper middle income
+lsec,ARG,79.9,82.01,80.26,84.57,79.61,85.84,convergence,Argentina,Latin America & Caribbean,Upper middle income
+lsec,ARM,99.01,99.13,99.02,99.27,98.98,99.34,convergence,Armenia,Europe & Central Asia,Upper middle income
+lsec,AUS,98.84,99.09,98.98,99.24,98.94,99.31,convergence,Australia,East Asia & Pacific,High income
+lsec,AUT,98.45,98.6,98.44,98.84,98.37,98.95,convergence,Austria,Europe & Central Asia,High income
+lsec,AZE,96.12,96.91,96.55,97.42,96.42,97.66,convergence,Azerbaijan,Europe & Central Asia,Upper middle income
+lsec,BDI,33.69,40.73,38.0,45.25,37.06,47.75,convergence,Burundi,Sub-Saharan Africa,Low income
+lsec,BEL,91.69,92.84,92.04,93.98,91.74,94.52,convergence,Belgium,Europe & Central Asia,High income
+lsec,BEN,38.34,44.77,41.96,49.36,40.99,51.88,convergence,Benin,Sub-Saharan Africa,Lower middle income
+lsec,BFA,43.89,49.21,46.36,53.82,45.36,56.31,convergence,Burkina Faso,Sub-Saharan Africa,Low income
+lsec,BGD,75.34,81.53,79.75,84.15,79.09,85.45,convergence,Bangladesh,South Asia,Lower middle income
+lsec,BGR,94.23,94.56,93.94,95.44,93.71,95.86,convergence,Bulgaria,Europe & Central Asia,High income
+lsec,BIH,98.65,98.89,98.76,99.08,98.71,99.17,convergence,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income
+lsec,BLR,99.0,99.14,99.04,99.29,99.0,99.35,convergence,Belarus,Europe & Central Asia,Upper middle income
+lsec,BOL,95.52,96.57,96.17,97.13,96.02,97.4,convergence,Bolivia,Latin America & Caribbean,Lower middle income
+lsec,BRA,89.2,91.71,90.8,93.01,90.45,93.63,convergence,Brazil,Latin America & Caribbean,Upper middle income
+lsec,BRB,99.55,99.56,99.44,99.58,99.42,99.62,convergence,Barbados,Latin America & Caribbean,High income
+lsec,BTN,88.34,92.75,91.94,93.9,91.64,94.45,convergence,Bhutan,South Asia,Lower middle income
+lsec,BWA,93.37,95.78,95.3,96.47,95.11,96.8,convergence,Botswana,Sub-Saharan Africa,Upper middle income
+lsec,CAF,14.01,15.16,13.75,17.69,13.28,19.2,convergence,Central African Republic,Sub-Saharan Africa,Low income
+lsec,CAN,99.19,99.28,99.19,99.4,99.16,99.46,convergence,Canada,North America,High income
+lsec,CHE,98.89,99.13,99.02,99.27,98.98,99.34,convergence,Switzerland,Europe & Central Asia,High income
+lsec,CHL,98.07,98.48,98.3,98.74,98.23,98.85,convergence,Chile,Latin America & Caribbean,High income
+lsec,CHN,94.7,95.59,95.09,96.31,94.89,96.65,convergence,China,East Asia & Pacific,Upper middle income
+lsec,CIV,41.94,47.6,44.76,52.21,43.77,54.71,convergence,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income
+lsec,CMR,49.85,54.62,51.77,59.14,50.77,61.55,convergence,Cameroon,Sub-Saharan Africa,Lower middle income
+lsec,COD,54.61,57.9,55.1,62.32,54.1,64.66,convergence,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income
+lsec,COG,63.47,70.77,68.35,74.44,67.48,76.3,convergence,"Congo, Rep.",Sub-Saharan Africa,Lower middle income
+lsec,COL,81.15,86.35,84.95,88.38,84.43,89.38,convergence,Colombia,Latin America & Caribbean,Upper middle income
+lsec,COM,63.77,69.45,66.98,73.22,66.08,75.15,convergence,Comoros,Sub-Saharan Africa,Lower middle income
+lsec,CRI,74.3,79.69,77.77,82.51,77.07,83.92,convergence,Costa Rica,Latin America & Caribbean,High income
+lsec,CUB,95.97,96.3,95.87,96.9,95.7,97.19,convergence,Cuba,Latin America & Caribbean,Upper middle income
+lsec,CYP,94.65,95.0,94.43,95.81,94.22,96.2,convergence,Cyprus,Europe & Central Asia,High income
+lsec,CZE,96.0,96.26,95.83,96.87,95.67,97.16,convergence,Czechia,Europe & Central Asia,High income
+lsec,DEU,92.73,93.23,92.48,94.31,92.19,94.83,convergence,Germany,Europe & Central Asia,High income
+lsec,DJI,68.22,73.88,71.62,77.28,70.79,79.0,convergence,Djibouti,Middle East & North Africa,Lower middle income
+lsec,DNK,99.74,99.49,99.43,99.58,99.41,99.62,convergence,Denmark,Europe & Central Asia,High income
+lsec,DOM,89.05,90.97,89.98,92.37,89.62,93.05,convergence,Dominican Republic,Latin America & Caribbean,Upper middle income
+lsec,DZA,73.69,77.9,75.87,80.92,75.13,82.42,convergence,Algeria,Middle East & North Africa,Upper middle income
+lsec,ECU,96.45,98.24,98.03,98.54,97.96,98.67,convergence,Ecuador,Latin America & Caribbean,Upper middle income
+lsec,EGY,88.73,91.85,90.95,93.13,90.61,93.74,convergence,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income
+lsec,ESP,95.5,96.58,96.18,97.14,96.03,97.41,convergence,Spain,Europe & Central Asia,High income
+lsec,EST,97.05,97.28,96.96,97.73,96.84,97.94,convergence,Estonia,Europe & Central Asia,High income
+lsec,ETH,29.52,33.91,31.4,38.16,30.54,40.56,convergence,Ethiopia,Sub-Saharan Africa,Low income
+lsec,FIN,99.7,99.49,99.43,99.58,99.41,99.62,convergence,Finland,Europe & Central Asia,High income
+lsec,FJI,95.74,96.69,96.31,97.24,96.16,97.49,convergence,Fiji,East Asia & Pacific,Upper middle income
+lsec,FRA,98.57,98.88,98.75,99.07,98.7,99.16,convergence,France,Europe & Central Asia,High income
+lsec,GAB,46.53,48.76,45.91,53.36,44.91,55.86,convergence,Gabon,Sub-Saharan Africa,Upper middle income
+lsec,GBR,99.9,99.5,99.44,99.58,99.42,99.62,convergence,United Kingdom,Europe & Central Asia,High income
+lsec,GEO,98.71,98.84,98.7,99.04,98.65,99.13,convergence,Georgia,Europe & Central Asia,Upper middle income
+lsec,GHA,65.2,69.51,67.04,73.28,66.15,75.2,convergence,Ghana,Sub-Saharan Africa,Lower middle income
+lsec,GIN,42.61,49.51,46.66,54.11,45.66,56.6,convergence,Guinea,Sub-Saharan Africa,Lower middle income
+lsec,GMB,57.04,61.7,58.97,65.96,57.99,68.18,convergence,"Gambia, The",Sub-Saharan Africa,Low income
+lsec,GNB,16.46,18.24,16.59,21.15,16.04,22.88,convergence,Guinea-Bissau,Sub-Saharan Africa,Low income
+lsec,GNQ,32.32,35.84,33.26,40.19,32.37,42.63,convergence,Equatorial Guinea,Sub-Saharan Africa,Upper middle income
+lsec,GRC,96.42,97.43,97.13,97.85,97.01,98.05,convergence,Greece,Europe & Central Asia,High income
+lsec,GTM,58.36,63.77,61.09,67.92,60.13,70.07,convergence,Guatemala,Latin America & Caribbean,Upper middle income
+lsec,GUY,96.23,97.47,97.17,97.89,97.06,98.09,convergence,Guyana,Latin America & Caribbean,High income
+lsec,HND,57.46,63.06,60.36,67.25,59.39,69.42,convergence,Honduras,Latin America & Caribbean,Lower middle income
+lsec,HRV,98.8,99.04,98.92,99.2,98.88,99.27,convergence,Croatia,Europe & Central Asia,High income
+lsec,HTI,40.6,47.3,44.46,51.91,43.47,54.41,convergence,Haiti,Latin America & Caribbean,Lower middle income
+lsec,HUN,95.88,96.09,95.64,96.73,95.47,97.03,convergence,Hungary,Europe & Central Asia,High income
+lsec,IDN,91.36,93.34,92.59,94.4,92.31,94.91,convergence,Indonesia,East Asia & Pacific,Upper middle income
+lsec,IND,90.51,93.31,92.56,94.38,92.28,94.89,convergence,India,South Asia,Lower middle income
+lsec,IRL,98.85,99.12,99.02,99.27,98.98,99.34,convergence,Ireland,Europe & Central Asia,High income
+lsec,IRN,92.1,93.89,93.2,94.86,92.94,95.33,convergence,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income
+lsec,IRQ,52.32,55.46,52.63,59.96,51.62,62.36,convergence,Iraq,Middle East & North Africa,Upper middle income
+lsec,ISL,99.07,99.17,99.07,99.31,99.03,99.37,convergence,Iceland,Europe & Central Asia,High income
+lsec,ISR,98.71,99.0,98.88,99.17,98.84,99.25,convergence,Israel,Middle East & North Africa,High income
+lsec,ITA,99.31,99.49,99.43,99.58,99.41,99.62,convergence,Italy,Europe & Central Asia,High income
+lsec,JAM,97.34,97.98,97.74,98.31,97.65,98.47,convergence,Jamaica,Latin America & Caribbean,Upper middle income
+lsec,JOR,93.39,94.95,94.38,95.77,94.16,96.16,convergence,Jordan,Middle East & North Africa,Upper middle income
+lsec,KAZ,99.59,99.53,99.44,99.58,99.42,99.62,convergence,Kazakhstan,Europe & Central Asia,Upper middle income
+lsec,KEN,60.34,62.12,59.4,66.36,58.43,68.57,convergence,Kenya,Sub-Saharan Africa,Lower middle income
+lsec,KGZ,98.69,98.94,98.81,99.11,98.76,99.2,convergence,Kyrgyz Republic,Europe & Central Asia,Lower middle income
+lsec,KHM,60.77,69.21,66.73,73.0,65.83,74.94,convergence,Cambodia,East Asia & Pacific,Lower middle income
+lsec,KIR,81.08,83.33,81.68,85.74,81.07,86.93,convergence,Kiribati,East Asia & Pacific,Lower middle income
+lsec,KOR,100.0,99.51,99.44,99.58,99.42,99.62,convergence,"Korea, Rep.",East Asia & Pacific,High income
+lsec,LAO,55.07,59.95,57.17,64.28,56.19,66.56,convergence,Lao PDR,East Asia & Pacific,Lower middle income
+lsec,LBR,22.66,23.55,21.55,27.03,20.88,29.06,convergence,Liberia,Sub-Saharan Africa,Low income
+lsec,LCA,98.29,99.12,99.01,99.27,98.97,99.34,convergence,St. Lucia,Latin America & Caribbean,Upper middle income
+lsec,LSO,44.08,50.75,47.89,55.34,46.89,57.81,convergence,Lesotho,Sub-Saharan Africa,Lower middle income
+lsec,LTU,99.2,99.31,99.22,99.42,99.19,99.48,convergence,Lithuania,Europe & Central Asia,High income
+lsec,LUX,89.75,93.91,93.22,94.88,92.97,95.35,convergence,Luxembourg,Europe & Central Asia,High income
+lsec,LVA,98.53,98.7,98.54,98.91,98.48,99.02,convergence,Latvia,Europe & Central Asia,High income
+lsec,MAR,47.72,50.7,47.84,55.29,46.84,57.77,convergence,Morocco,Middle East & North Africa,Lower middle income
+lsec,MDA,96.88,97.34,97.03,97.78,96.91,97.99,convergence,Moldova,Europe & Central Asia,Upper middle income
+lsec,MDG,28.46,31.21,28.81,35.31,28.0,37.64,convergence,Madagascar,Sub-Saharan Africa,Low income
+lsec,MDV,97.89,99.12,99.01,99.26,98.97,99.33,convergence,Maldives,South Asia,Upper middle income
+lsec,MEX,89.46,91.77,90.86,93.06,90.53,93.68,convergence,Mexico,Latin America & Caribbean,Upper middle income
+lsec,MKD,97.75,98.21,98.0,98.51,97.92,98.65,convergence,North Macedonia,Europe & Central Asia,Upper middle income
+lsec,MLI,26.87,29.34,27.03,33.31,26.24,35.58,convergence,Mali,Sub-Saharan Africa,Low income
+lsec,MLT,98.07,98.48,98.3,98.74,98.24,98.86,convergence,Malta,Middle East & North Africa,High income
+lsec,MMR,53.69,59.16,56.37,63.53,55.38,65.83,convergence,Myanmar,East Asia & Pacific,Lower middle income
+lsec,MNE,97.94,98.1,97.88,98.42,97.79,98.57,convergence,Montenegro,Europe & Central Asia,Upper middle income
+lsec,MNG,98.23,99.18,99.08,99.32,99.05,99.38,convergence,Mongolia,East Asia & Pacific,Upper middle income
+lsec,MOZ,19.39,23.17,21.19,26.61,20.53,28.62,convergence,Mozambique,Sub-Saharan Africa,Low income
+lsec,MRT,41.64,46.46,43.63,51.07,42.65,53.58,convergence,Mauritania,Sub-Saharan Africa,Lower middle income
+lsec,MUS,93.47,94.91,94.33,95.73,94.11,96.12,convergence,Mauritius,Sub-Saharan Africa,Upper middle income
+lsec,MWI,29.76,32.82,30.35,37.01,29.51,39.38,convergence,Malawi,Sub-Saharan Africa,Low income
+lsec,MYS,98.7,99.28,99.19,99.4,99.16,99.46,convergence,Malaysia,East Asia & Pacific,Upper middle income
+lsec,NAM,56.15,60.03,57.26,64.36,56.27,66.64,convergence,Namibia,Sub-Saharan Africa,Lower middle income
+lsec,NER,38.25,48.13,45.29,52.74,44.29,55.24,convergence,Niger,Sub-Saharan Africa,Low income
+lsec,NGA,66.83,70.26,67.82,73.97,66.94,75.86,convergence,Nigeria,Sub-Saharan Africa,Lower middle income
+lsec,NIC,51.28,54.54,51.69,59.06,50.69,61.47,convergence,Nicaragua,Latin America & Caribbean,Lower middle income
+lsec,NLD,89.22,90.94,89.96,92.35,89.59,93.03,convergence,Netherlands,Europe & Central Asia,High income
+lsec,NOR,99.8,99.52,99.44,99.58,99.42,99.62,convergence,Norway,Europe & Central Asia,High income
+lsec,NPL,82.63,88.53,87.32,90.28,86.87,91.12,convergence,Nepal,South Asia,Lower middle income
+lsec,NRU,70.75,73.47,71.19,76.91,70.36,78.65,convergence,Naoero,East Asia & Pacific,High income
+lsec,PAK,55.89,60.07,57.3,64.4,56.31,66.68,convergence,Pakistan,Middle East & North Africa,Lower middle income
+lsec,PAN,78.76,81.5,79.72,84.12,79.06,85.42,convergence,Panama,Latin America & Caribbean,High income
+lsec,PER,93.07,94.81,94.21,95.64,93.99,96.04,convergence,Peru,Latin America & Caribbean,Upper middle income
+lsec,PHL,83.12,86.66,85.28,88.65,84.77,89.63,convergence,Philippines,East Asia & Pacific,Upper middle income
+lsec,PNG,36.85,40.48,37.76,44.99,36.82,47.5,convergence,Papua New Guinea,East Asia & Pacific,Lower middle income
+lsec,POL,98.83,99.12,99.01,99.27,98.97,99.34,convergence,Poland,Europe & Central Asia,High income
+lsec,PRT,94.44,95.93,95.46,96.59,95.28,96.91,convergence,Portugal,Europe & Central Asia,High income
+lsec,PRY,82.06,85.33,83.84,87.49,83.29,88.55,convergence,Paraguay,Latin America & Caribbean,Upper middle income
+lsec,PSE,94.85,96.45,96.04,97.03,95.88,97.31,convergence,West Bank and Gaza,Middle East & North Africa,Lower middle income
+lsec,QAT,100.0,99.88,99.44,99.58,99.42,99.62,convergence,Qatar,Middle East & North Africa,High income
+lsec,ROU,93.22,93.84,93.14,94.82,92.88,95.29,convergence,Romania,Europe & Central Asia,High income
+lsec,RUS,99.65,99.46,99.39,99.55,99.37,99.59,convergence,Russian Federation,Europe & Central Asia,High income
+lsec,RWA,35.53,40.15,37.44,44.65,36.5,47.15,convergence,Rwanda,Sub-Saharan Africa,Low income
+lsec,SDN,40.8,43.14,40.36,47.71,39.4,50.23,convergence,Sudan,Sub-Saharan Africa,Low income
+lsec,SEN,38.63,46.68,43.84,51.28,42.86,53.79,convergence,Senegal,Sub-Saharan Africa,Lower middle income
+lsec,SLE,46.93,50.68,47.82,55.27,46.82,57.75,convergence,Sierra Leone,Sub-Saharan Africa,Low income
+lsec,SLV,77.73,82.46,80.75,84.97,80.12,86.21,convergence,El Salvador,Latin America & Caribbean,Upper middle income
+lsec,SOM,22.86,24.8,22.73,28.4,22.03,30.49,convergence,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income
+lsec,SRB,98.86,99.0,98.88,99.17,98.84,99.25,convergence,Serbia,Europe & Central Asia,Upper middle income
+lsec,SSD,13.73,15.26,13.84,17.8,13.37,19.33,convergence,South Sudan,Sub-Saharan Africa,Low income
+lsec,STP,89.62,94.21,93.55,95.14,93.31,95.58,convergence,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income
+lsec,SUR,61.34,63.87,61.19,68.01,60.23,70.16,convergence,Suriname,Latin America & Caribbean,Upper middle income
+lsec,SVK,99.04,99.08,98.97,99.23,98.93,99.31,convergence,Slovak Republic,Europe & Central Asia,High income
+lsec,SVN,99.35,99.49,99.43,99.57,99.4,99.62,convergence,Slovenia,Europe & Central Asia,High income
+lsec,SWE,99.38,99.5,99.44,99.58,99.42,99.62,convergence,Sweden,Europe & Central Asia,High income
+lsec,SYR,52.9,56.9,54.08,61.35,53.08,63.71,convergence,Syrian Arab Republic,Middle East & North Africa,Low income
+lsec,TCD,19.97,23.14,21.17,26.58,20.51,28.6,convergence,Chad,Sub-Saharan Africa,Low income
+lsec,TGO,48.78,54.44,51.6,58.97,50.59,61.38,convergence,Togo,Sub-Saharan Africa,Lower middle income
+lsec,THA,92.34,94.83,94.24,95.67,94.02,96.07,convergence,Thailand,East Asia & Pacific,Upper middle income
+lsec,TJK,97.27,97.96,97.72,98.3,97.62,98.46,convergence,Tajikistan,Europe & Central Asia,Lower middle income
+lsec,TKM,99.72,99.53,99.44,99.58,99.42,99.62,convergence,Turkmenistan,Europe & Central Asia,Upper middle income
+lsec,TLS,67.26,74.28,72.04,77.65,71.22,79.35,convergence,Timor-Leste,East Asia & Pacific,Lower middle income
+lsec,TON,87.45,89.31,88.16,90.94,87.74,91.74,convergence,Tonga,East Asia & Pacific,Upper middle income
+lsec,TTO,95.2,95.97,95.51,96.63,95.33,96.94,convergence,Trinidad and Tobago,Latin America & Caribbean,High income
+lsec,TUR,97.59,98.99,98.87,99.16,98.82,99.24,convergence,Turkiye,Europe & Central Asia,Upper middle income
+lsec,TUV,84.82,86.89,85.54,88.85,85.03,89.81,convergence,Tuvalu,East Asia & Pacific,Upper middle income
+lsec,TZA,34.21,42.49,39.72,47.05,38.76,49.56,convergence,Tanzania,Sub-Saharan Africa,Lower middle income
+lsec,UGA,29.32,33.58,31.08,37.82,30.23,40.21,convergence,Uganda,Sub-Saharan Africa,Low income
+lsec,UKR,98.89,99.05,98.94,99.21,98.9,99.29,convergence,Ukraine,Europe & Central Asia,Upper middle income
+lsec,URY,71.08,73.31,71.02,76.76,70.18,78.51,convergence,Uruguay,Latin America & Caribbean,High income
+lsec,USA,99.03,99.15,99.05,99.29,99.01,99.36,convergence,United States,North America,High income
+lsec,UZB,98.64,98.81,98.67,99.01,98.61,99.1,convergence,Uzbekistan,Europe & Central Asia,Lower middle income
+lsec,VEN,70.04,72.55,70.22,76.07,69.37,77.85,convergence,"Venezuela, RB",Latin America & Caribbean,Lower middle income
+lsec,VNM,87.46,91.7,90.78,93.0,90.44,93.63,convergence,Viet Nam,East Asia & Pacific,Upper middle income
+lsec,VUT,45.69,47.97,45.12,52.58,44.13,55.08,convergence,Vanuatu,East Asia & Pacific,Lower middle income
+lsec,WSM,97.29,97.56,97.27,97.96,97.16,98.15,convergence,Samoa,East Asia & Pacific,Upper middle income
+lsec,YEM,58.84,64.28,61.62,68.4,60.66,70.54,convergence,"Yemen, Rep.",Middle East & North Africa,Low income
+lsec,ZAF,90.36,92.36,91.52,93.57,91.2,94.15,convergence,South Africa,Sub-Saharan Africa,Upper middle income
+lsec,ZMB,50.15,53.82,50.97,58.36,49.96,60.78,convergence,Zambia,Sub-Saharan Africa,Lower middle income
+lsec,ZWE,76.43,78.1,76.08,81.09,75.34,82.59,convergence,Zimbabwe,Sub-Saharan Africa,Lower middle income
+usec,AGO,24.4,26.43,25.35,29.35,24.47,30.74,damped_trend,Angola,Sub-Saharan Africa,Lower middle income
+usec,ALB,88.9,91.78,91.34,92.81,90.96,93.24,damped_trend,Albania,Europe & Central Asia,Upper middle income
+usec,ARG,68.55,70.15,68.96,73.1,67.94,74.38,damped_trend,Argentina,Latin America & Caribbean,Upper middle income
+usec,ARM,94.42,94.76,94.48,95.44,94.22,95.72,damped_trend,Armenia,Europe & Central Asia,Upper middle income
+usec,AUS,89.14,90.23,89.72,91.44,89.28,91.94,damped_trend,Australia,East Asia & Pacific,High income
+usec,AUT,86.14,86.71,86.05,88.3,85.48,88.97,damped_trend,Austria,Europe & Central Asia,High income
+usec,AZE,95.87,97.1,96.93,97.48,96.79,97.64,damped_trend,Azerbaijan,Europe & Central Asia,Upper middle income
+usec,BDI,10.2,11.68,11.12,13.27,10.66,14.05,damped_trend,Burundi,Sub-Saharan Africa,Low income
+usec,BEL,86.34,87.41,86.78,88.92,86.22,89.56,damped_trend,Belgium,Europe & Central Asia,High income
+usec,BEN,18.29,21.07,20.15,23.59,19.4,24.8,damped_trend,Benin,Sub-Saharan Africa,Lower middle income
+usec,BFA,16.04,20.67,19.76,23.15,19.02,24.35,damped_trend,Burkina Faso,Sub-Saharan Africa,Low income
+usec,BGD,38.88,45.77,44.38,49.4,43.22,51.05,damped_trend,Bangladesh,South Asia,Lower middle income
+usec,BGR,87.21,88.03,87.42,89.48,86.89,90.08,damped_trend,Bulgaria,Europe & Central Asia,High income
+usec,BIH,66.46,68.46,67.23,71.51,66.18,72.84,damped_trend,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income
+usec,BLR,94.55,95.42,95.17,96.02,94.95,96.26,damped_trend,Belarus,Europe & Central Asia,Upper middle income
+usec,BOL,82.46,86.18,85.49,87.82,84.9,88.51,damped_trend,Bolivia,Latin America & Caribbean,Lower middle income
+usec,BRA,72.18,75.95,74.91,78.51,74.01,79.6,damped_trend,Brazil,Latin America & Caribbean,Upper middle income
+usec,BRB,95.71,96.28,96.07,96.77,95.89,96.97,damped_trend,Barbados,Latin America & Caribbean,High income
+usec,BTN,76.82,81.89,81.04,83.95,80.3,84.82,damped_trend,Bhutan,South Asia,Lower middle income
+usec,BWA,65.38,69.58,68.37,72.57,67.34,73.86,damped_trend,Botswana,Sub-Saharan Africa,Upper middle income
+usec,CAF,5.55,5.94,5.64,6.81,5.39,7.24,damped_trend,Central African Republic,Sub-Saharan Africa,Low income
+usec,CAN,88.41,89.06,88.5,90.4,88.01,90.96,damped_trend,Canada,North America,High income
+usec,CHE,92.96,93.46,93.11,94.3,92.8,94.64,damped_trend,Switzerland,Europe & Central Asia,High income
+usec,CHL,86.87,88.44,87.85,89.84,87.33,90.43,damped_trend,Chile,Latin America & Caribbean,High income
+usec,CHN,89.82,93.88,93.55,94.66,93.26,94.99,damped_trend,China,East Asia & Pacific,Upper middle income
+usec,CIV,16.89,19.32,18.45,21.69,17.75,22.83,damped_trend,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income
+usec,CMR,22.69,24.86,23.82,27.68,22.98,29.02,damped_trend,Cameroon,Sub-Saharan Africa,Lower middle income
+usec,COD,26.38,28.61,27.48,31.67,26.55,33.12,damped_trend,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income
+usec,COG,31.98,34.88,33.62,38.26,32.57,39.83,damped_trend,"Congo, Rep.",Sub-Saharan Africa,Lower middle income
+usec,COL,67.13,67.4,66.15,70.51,65.09,71.87,damped_trend,Colombia,Latin America & Caribbean,Upper middle income
+usec,COM,35.9,40.43,39.09,43.98,37.97,45.62,damped_trend,Comoros,Sub-Saharan Africa,Lower middle income
+usec,CRI,57.98,60.12,58.77,63.56,57.62,65.07,damped_trend,Costa Rica,Latin America & Caribbean,High income
+usec,CUB,74.13,74.7,73.62,77.35,72.7,78.49,damped_trend,Cuba,Latin America & Caribbean,Upper middle income
+usec,CYP,93.28,94.1,93.78,94.86,93.5,95.18,damped_trend,Cyprus,Europe & Central Asia,High income
+usec,CZE,90.39,90.58,90.09,91.75,89.66,92.24,damped_trend,Czechia,Europe & Central Asia,High income
+usec,DEU,80.95,81.71,80.85,83.78,80.11,84.66,damped_trend,Germany,Europe & Central Asia,High income
+usec,DJI,35.12,39.12,37.78,42.63,36.68,44.25,damped_trend,Djibouti,Middle East & North Africa,Lower middle income
+usec,DNK,76.72,77.55,76.55,79.98,75.69,81.02,damped_trend,Denmark,Europe & Central Asia,High income
+usec,DOM,64.68,67.71,66.47,70.81,65.41,72.15,damped_trend,Dominican Republic,Latin America & Caribbean,Upper middle income
+usec,DZA,50.71,55.82,54.43,59.37,53.26,60.96,damped_trend,Algeria,Middle East & North Africa,Upper middle income
+usec,ECU,77.69,80.66,79.76,82.83,78.99,83.75,damped_trend,Ecuador,Latin America & Caribbean,Upper middle income
+usec,EGY,88.21,90.37,89.87,91.56,89.43,92.06,damped_trend,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income
+usec,ESP,74.82,76.45,75.42,78.97,74.54,80.05,damped_trend,Spain,Europe & Central Asia,High income
+usec,EST,85.87,86.57,85.9,88.18,85.32,88.85,damped_trend,Estonia,Europe & Central Asia,High income
+usec,ETH,15.45,16.94,16.16,19.09,15.53,20.13,damped_trend,Ethiopia,Sub-Saharan Africa,Low income
+usec,FIN,89.75,90.29,89.79,91.49,89.34,91.99,damped_trend,Finland,Europe & Central Asia,High income
+usec,FJI,58.98,64.3,63.0,67.56,61.89,69.0,damped_trend,Fiji,East Asia & Pacific,Upper middle income
+usec,FRA,87.56,88.73,88.16,90.11,87.66,90.68,damped_trend,France,Europe & Central Asia,High income
+usec,GAB,22.78,24.9,23.86,27.72,23.01,29.06,damped_trend,Gabon,Sub-Saharan Africa,Upper middle income
+usec,GBR,90.29,90.92,90.44,92.05,90.03,92.52,damped_trend,United Kingdom,Europe & Central Asia,High income
+usec,GEO,92.53,93.01,92.64,93.9,92.31,94.27,damped_trend,Georgia,Europe & Central Asia,Upper middle income
+usec,GHA,47.22,57.27,55.88,60.78,54.72,62.35,damped_trend,Ghana,Sub-Saharan Africa,Lower middle income
+usec,GIN,24.98,27.78,26.67,30.8,25.76,32.22,damped_trend,Guinea,Sub-Saharan Africa,Lower middle income
+usec,GMB,34.02,36.69,35.4,40.13,34.32,41.73,damped_trend,"Gambia, The",Sub-Saharan Africa,Low income
+usec,GNB,12.68,14.08,13.41,15.93,12.87,16.83,damped_trend,Guinea-Bissau,Sub-Saharan Africa,Low income
+usec,GNQ,8.98,9.63,9.15,10.97,8.76,11.63,damped_trend,Equatorial Guinea,Sub-Saharan Africa,Upper middle income
+usec,GRC,95.22,96.16,95.95,96.66,95.76,96.87,damped_trend,Greece,Europe & Central Asia,High income
+usec,GTM,40.82,43.67,42.29,47.27,41.14,48.92,damped_trend,Guatemala,Latin America & Caribbean,Upper middle income
+usec,GUY,70.7,74.13,73.04,76.82,72.1,77.98,damped_trend,Guyana,Latin America & Caribbean,High income
+usec,HND,48.1,51.08,49.68,54.71,48.5,56.34,damped_trend,Honduras,Latin America & Caribbean,Lower middle income
+usec,HRV,98.2,98.72,98.65,98.89,98.58,98.96,damped_trend,Croatia,Europe & Central Asia,High income
+usec,HTI,18.48,21.12,20.2,23.65,19.45,24.86,damped_trend,Haiti,Latin America & Caribbean,Lower middle income
+usec,HUN,86.31,87.12,86.48,88.67,85.92,89.32,damped_trend,Hungary,Europe & Central Asia,High income
+usec,IDN,72.75,76.54,75.52,79.05,74.63,80.13,damped_trend,Indonesia,East Asia & Pacific,Upper middle income
+usec,IND,65.05,70.14,68.95,73.1,67.93,74.38,damped_trend,India,South Asia,Lower middle income
+usec,IRL,95.09,95.94,95.72,96.47,95.52,96.69,damped_trend,Ireland,Europe & Central Asia,High income
+usec,IRN,75.5,79.11,78.17,81.42,77.35,82.4,damped_trend,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income
+usec,IRQ,57.15,66.46,65.19,69.62,64.12,71.0,damped_trend,Iraq,Middle East & North Africa,Upper middle income
+usec,ISL,66.44,67.27,66.02,70.39,64.95,71.75,damped_trend,Iceland,Europe & Central Asia,High income
+usec,ISR,93.2,94.05,93.73,94.81,93.44,95.13,damped_trend,Israel,Middle East & North Africa,High income
+usec,ITA,87.5,89.31,88.77,90.63,88.29,91.17,damped_trend,Italy,Europe & Central Asia,High income
+usec,JAM,92.0,93.37,93.02,94.22,92.7,94.57,damped_trend,Jamaica,Latin America & Caribbean,Upper middle income
+usec,JOR,70.14,73.67,72.57,76.4,71.62,77.57,damped_trend,Jordan,Middle East & North Africa,Upper middle income
+usec,KAZ,97.86,98.26,98.16,98.49,98.07,98.59,damped_trend,Kazakhstan,Europe & Central Asia,Upper middle income
+usec,KEN,41.64,43.42,42.04,47.02,40.9,48.67,damped_trend,Kenya,Sub-Saharan Africa,Lower middle income
+usec,KGZ,93.42,94.18,93.86,94.93,93.58,95.23,damped_trend,Kyrgyz Republic,Europe & Central Asia,Lower middle income
+usec,KHM,25.65,29.99,28.83,33.13,27.87,34.62,damped_trend,Cambodia,East Asia & Pacific,Lower middle income
+usec,KIR,21.42,24.84,23.8,27.65,22.96,28.99,damped_trend,Kiribati,East Asia & Pacific,Lower middle income
+usec,KOR,99.27,99.4,99.37,99.48,99.34,99.51,damped_trend,"Korea, Rep.",East Asia & Pacific,High income
+usec,LAO,36.4,39.19,37.86,42.71,36.76,44.34,damped_trend,Lao PDR,East Asia & Pacific,Lower middle income
+usec,LBR,14.25,15.04,14.33,16.99,13.76,17.95,damped_trend,Liberia,Sub-Saharan Africa,Low income
+usec,LCA,94.25,96.08,95.86,96.59,95.67,96.8,damped_trend,St. Lucia,Latin America & Caribbean,Upper middle income
+usec,LSO,28.44,30.6,29.41,33.77,28.44,35.26,damped_trend,Lesotho,Sub-Saharan Africa,Lower middle income
+usec,LTU,92.31,93.06,92.69,93.95,92.36,94.31,damped_trend,Lithuania,Europe & Central Asia,High income
+usec,LUX,81.68,83.14,82.33,85.08,81.64,85.9,damped_trend,Luxembourg,Europe & Central Asia,High income
+usec,LVA,87.53,88.63,88.05,90.01,87.54,90.59,damped_trend,Latvia,Europe & Central Asia,High income
+usec,MAR,27.02,28.55,27.41,31.61,26.48,33.05,damped_trend,Morocco,Middle East & North Africa,Lower middle income
+usec,MDA,92.82,93.37,93.01,94.22,92.7,94.56,damped_trend,Moldova,Europe & Central Asia,Upper middle income
+usec,MDG,14.61,16.04,15.3,18.1,14.7,19.1,damped_trend,Madagascar,Sub-Saharan Africa,Low income
+usec,MDV,40.49,45.66,44.27,49.29,43.1,50.94,damped_trend,Maldives,South Asia,Upper middle income
+usec,MEX,61.6,65.0,63.71,68.23,62.61,69.65,damped_trend,Mexico,Latin America & Caribbean,Upper middle income
+usec,MKD,86.31,88.78,88.21,90.15,87.71,90.72,damped_trend,North Macedonia,Europe & Central Asia,Upper middle income
+usec,MLI,11.29,11.89,11.32,13.51,10.85,14.3,damped_trend,Mali,Sub-Saharan Africa,Low income
+usec,MLT,83.98,86.94,86.29,88.51,85.72,89.16,damped_trend,Malta,Middle East & North Africa,High income
+usec,MMR,24.38,26.36,25.29,29.28,24.4,30.67,damped_trend,Myanmar,East Asia & Pacific,Lower middle income
+usec,MNE,88.97,90.36,89.86,91.56,89.42,92.06,damped_trend,Montenegro,Europe & Central Asia,Upper middle income
+usec,MNG,90.28,94.08,93.76,94.84,93.48,95.16,damped_trend,Mongolia,East Asia & Pacific,Upper middle income
+usec,MOZ,8.65,10.72,10.19,12.2,9.77,12.92,damped_trend,Mozambique,Sub-Saharan Africa,Low income
+usec,MRT,22.95,26.05,24.98,28.95,24.11,30.33,damped_trend,Mauritania,Sub-Saharan Africa,Lower middle income
+usec,MUS,55.96,65.15,63.86,68.37,62.76,69.79,damped_trend,Mauritius,Sub-Saharan Africa,Upper middle income
+usec,MWI,18.13,20.17,19.28,22.62,18.56,23.79,damped_trend,Malawi,Sub-Saharan Africa,Low income
+usec,MYS,63.26,67.93,66.69,71.02,65.64,72.36,damped_trend,Malaysia,East Asia & Pacific,Upper middle income
+usec,NAM,37.58,39.69,38.35,43.22,37.24,44.85,damped_trend,Namibia,Sub-Saharan Africa,Lower middle income
+usec,NER,4.95,5.61,5.32,6.43,5.09,6.84,damped_trend,Niger,Sub-Saharan Africa,Low income
+usec,NGA,57.75,59.75,58.39,63.19,57.24,64.72,damped_trend,Nigeria,Sub-Saharan Africa,Lower middle income
+usec,NIC,39.5,41.51,40.15,45.08,39.02,46.72,damped_trend,Nicaragua,Latin America & Caribbean,Lower middle income
+usec,NLD,79.98,81.2,80.32,83.32,79.56,84.22,damped_trend,Netherlands,Europe & Central Asia,High income
+usec,NOR,80.75,81.74,80.89,83.82,80.15,84.69,damped_trend,Norway,Europe & Central Asia,High income
+usec,NPL,42.48,57.34,55.96,60.86,54.79,62.42,damped_trend,Nepal,South Asia,Lower middle income
+usec,NRU,49.35,52.72,51.31,56.32,50.13,57.94,damped_trend,Naoero,East Asia & Pacific,High income
+usec,PAK,38.95,45.92,44.53,49.55,43.36,51.2,damped_trend,Pakistan,Middle East & North Africa,Lower middle income
+usec,PAN,64.22,66.12,64.85,69.3,63.77,70.69,damped_trend,Panama,Latin America & Caribbean,High income
+usec,PER,86.72,89.03,88.47,90.37,87.97,90.93,damped_trend,Peru,Latin America & Caribbean,Upper middle income
+usec,PHL,73.54,75.06,74.0,77.69,73.08,78.81,damped_trend,Philippines,East Asia & Pacific,Upper middle income
+usec,PNG,14.24,15.3,14.59,17.29,14.01,18.25,damped_trend,Papua New Guinea,East Asia & Pacific,Lower middle income
+usec,POL,91.82,92.22,91.8,93.2,91.44,93.61,damped_trend,Poland,Europe & Central Asia,High income
+usec,PRT,83.1,86.31,85.63,87.94,85.04,88.62,damped_trend,Portugal,Europe & Central Asia,High income
+usec,PRY,68.65,70.92,69.75,73.83,68.75,75.09,damped_trend,Paraguay,Latin America & Caribbean,Upper middle income
+usec,PSE,76.12,79.86,78.94,82.1,78.14,83.05,damped_trend,West Bank and Gaza,Middle East & North Africa,Lower middle income
+usec,QAT,92.12,94.69,94.4,95.38,94.14,95.66,damped_trend,Qatar,Middle East & North Africa,High income
+usec,ROU,81.93,83.0,82.2,84.96,81.49,85.78,damped_trend,Romania,Europe & Central Asia,High income
+usec,RUS,91.4,91.98,91.56,92.99,91.18,93.41,damped_trend,Russian Federation,Europe & Central Asia,High income
+usec,RWA,22.71,27.46,26.35,30.45,25.45,31.87,damped_trend,Rwanda,Sub-Saharan Africa,Low income
+usec,SDN,33.58,36.13,34.84,39.55,33.77,41.14,damped_trend,Sudan,Sub-Saharan Africa,Low income
+usec,SEN,16.22,19.85,18.97,22.26,18.25,23.43,damped_trend,Senegal,Sub-Saharan Africa,Lower middle income
+usec,SLE,13.33,13.61,12.96,15.41,12.44,16.3,damped_trend,Sierra Leone,Sub-Saharan Africa,Low income
+usec,SLV,36.1,37.1,35.8,40.56,34.72,42.16,damped_trend,El Salvador,Latin America & Caribbean,Upper middle income
+usec,SOM,8.79,9.36,8.9,10.67,8.52,11.32,damped_trend,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income
+usec,SRB,82.76,84.89,84.15,86.66,83.51,87.41,damped_trend,Serbia,Europe & Central Asia,Upper middle income
+usec,SSD,2.13,2.39,2.26,2.75,2.16,2.93,damped_trend,South Sudan,Sub-Saharan Africa,Low income
+usec,STP,55.09,63.29,61.98,66.6,60.86,68.06,damped_trend,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income
+usec,SUR,34.48,36.68,35.39,40.12,34.31,41.72,damped_trend,Suriname,Latin America & Caribbean,Upper middle income
+usec,SVK,93.3,93.6,93.26,94.42,92.95,94.76,damped_trend,Slovak Republic,Europe & Central Asia,High income
+usec,SVN,93.2,94.03,93.71,94.8,93.42,95.11,damped_trend,Slovenia,Europe & Central Asia,High income
+usec,SWE,89.13,89.47,88.93,90.77,88.46,91.31,damped_trend,Sweden,Europe & Central Asia,High income
+usec,SYR,36.81,38.31,36.99,41.8,35.9,43.42,damped_trend,Syrian Arab Republic,Middle East & North Africa,Low income
+usec,TCD,6.59,6.87,6.51,7.86,6.23,8.35,damped_trend,Chad,Sub-Saharan Africa,Low income
+usec,TGO,22.09,25.19,24.15,28.03,23.29,29.39,damped_trend,Togo,Sub-Saharan Africa,Lower middle income
+usec,THA,72.72,77.0,75.99,79.48,75.12,80.53,damped_trend,Thailand,East Asia & Pacific,Upper middle income
+usec,TJK,85.22,88.89,88.32,90.25,87.82,90.81,damped_trend,Tajikistan,Europe & Central Asia,Lower middle income
+usec,TKM,95.38,95.69,95.45,96.25,95.24,96.48,damped_trend,Turkmenistan,Europe & Central Asia,Upper middle income
+usec,TLS,56.72,59.8,58.44,63.25,57.29,64.77,damped_trend,Timor-Leste,East Asia & Pacific,Lower middle income
+usec,TON,86.21,87.57,86.94,89.07,86.4,89.69,damped_trend,Tonga,East Asia & Pacific,Upper middle income
+usec,TTO,84.85,85.3,84.58,87.03,83.95,87.76,damped_trend,Trinidad and Tobago,Latin America & Caribbean,High income
+usec,TUR,78.12,82.25,81.41,84.28,80.69,85.13,damped_trend,Turkiye,Europe & Central Asia,Upper middle income
+usec,TUV,57.42,60.83,59.48,64.23,58.33,65.74,damped_trend,Tuvalu,East Asia & Pacific,Upper middle income
+usec,TZA,8.67,9.19,8.73,10.48,8.36,11.11,damped_trend,Tanzania,Sub-Saharan Africa,Lower middle income
+usec,UGA,17.77,18.93,18.08,21.26,17.39,22.39,damped_trend,Uganda,Sub-Saharan Africa,Low income
+usec,UKR,97.25,97.83,97.7,98.12,97.6,98.23,damped_trend,Ukraine,Europe & Central Asia,Upper middle income
+usec,URY,42.64,44.1,42.72,47.72,41.57,49.37,damped_trend,Uruguay,Latin America & Caribbean,High income
+usec,USA,93.5,93.85,93.52,94.64,93.22,94.96,damped_trend,United States,North America,High income
+usec,UZB,98.98,99.51,99.47,99.57,99.45,99.59,damped_trend,Uzbekistan,Europe & Central Asia,Lower middle income
+usec,VEN,44.46,46.31,44.91,49.94,43.74,51.59,damped_trend,"Venezuela, RB",Latin America & Caribbean,Lower middle income
+usec,VNM,51.98,56.03,54.64,59.58,53.47,61.16,damped_trend,Viet Nam,East Asia & Pacific,Upper middle income
+usec,VUT,11.32,12.15,11.56,13.79,11.09,14.6,damped_trend,Vanuatu,East Asia & Pacific,Lower middle income
+usec,WSM,61.21,64.3,63.0,67.57,61.89,69.0,damped_trend,Samoa,East Asia & Pacific,Upper middle income
+usec,YEM,39.94,43.42,42.04,47.02,40.89,48.67,damped_trend,"Yemen, Rep.",Middle East & North Africa,Low income
+usec,ZAF,54.12,56.61,55.23,60.15,54.06,61.72,damped_trend,South Africa,Sub-Saharan Africa,Upper middle income
+usec,ZMB,28.03,28.83,27.69,31.9,26.75,33.36,damped_trend,Zambia,Sub-Saharan Africa,Lower middle income
+usec,ZWE,8.15,8.15,7.74,9.31,7.41,9.88,damped_trend,Zimbabwe,Sub-Saharan Africa,Lower middle income

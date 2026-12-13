@@ -1,0 +1,25 @@
+level,scope,n,c2025,c2030,lo80,hi80,share_ge95_2030,share_ge95_2025
+lsec,World,160,75.85,78.67,77.29,80.81,0.41,0.38
+lsec,East Asia & Pacific,21,90.38,92.17,91.41,93.27,0.33,0.29
+lsec,Europe & Central Asia,48,97.79,98.15,97.93,98.44,0.88,0.83
+lsec,Latin America & Caribbean,26,83.91,86.69,85.48,88.48,0.35,0.35
+lsec,Middle East & North Africa,14,66.9,70.52,68.39,73.81,0.29,0.21
+lsec,North America,2,99.05,99.16,99.06,99.3,1.0,1.0
+lsec,South Asia,5,88.57,91.84,90.96,93.1,0.2,0.2
+lsec,Sub-Saharan Africa,44,46.39,50.43,47.93,54.47,0.02,0.0
+prim,World,164,86.84,88.77,88.18,89.76,0.62,0.59
+prim,East Asia & Pacific,22,97.87,98.5,98.4,98.67,0.64,0.64
+prim,Europe & Central Asia,48,99.44,99.33,99.27,99.41,1.0,1.0
+prim,Latin America & Caribbean,26,93.72,94.93,94.58,95.48,0.73,0.65
+prim,Middle East & North Africa,16,76.78,79.56,78.48,81.38,0.62,0.62
+prim,North America,2,99.98,99.5,99.46,99.56,1.0,1.0
+prim,South Asia,5,95.74,97.41,97.21,97.74,0.8,0.4
+prim,Sub-Saharan Africa,45,68.17,72.08,70.72,74.41,0.11,0.07
+usec,World,160,58.65,62.04,61.11,64.42,0.08,0.06
+usec,East Asia & Pacific,21,78.55,82.19,81.54,83.79,0.05,0.05
+usec,Europe & Central Asia,48,88.14,89.42,88.9,90.67,0.19,0.17
+usec,Latin America & Caribbean,26,65.18,67.96,66.84,70.77,0.08,0.04
+usec,Middle East & North Africa,14,53.71,58.79,57.63,61.75,0.0,0.0
+usec,North America,2,93.01,93.39,93.04,94.23,0.0,0.0
+usec,South Asia,5,61.52,67.02,65.8,70.07,0.0,0.0
+usec,Sub-Saharan Africa,44,27.84,29.85,28.87,32.44,0.0,0.0

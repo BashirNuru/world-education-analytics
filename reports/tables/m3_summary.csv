@@ -1,0 +1,11 @@
+,value
+best_model,ridge
+n_observed,105
+n_imputed,93
+cv_mae_pp,8.308721896432655
+baseline_mae_pp,20.577769819180716
+coverage_90,0.9238095238095237
+width_90_pp,43.690740365262094
+weighted_mean_observed_only,51.94379950059564
+weighted_mean_with_imputed,31.376165000397837
+imputed_median,13.504112002050556

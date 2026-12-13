@@ -1,0 +1,5 @@
+,MAE_pp,MAE_sd
+ridge,8.31,2.0
+random_forest,8.41,2.14
+gbm,8.88,2.11
+mean_only_baseline,20.58,

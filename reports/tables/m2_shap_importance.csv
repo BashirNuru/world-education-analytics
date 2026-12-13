@@ -1,0 +1,16 @@
+,mean_abs_shap
+fragile_int,0.034
+edu_exp_gdp,0.465
+poverty_215,0.512
+preprim_participation,0.544
+gov_effectiveness,0.552
+u5_mortality,0.787
+ptr_prim,0.873
+edu_exp_govshare,0.936
+internet_users,1.1
+urban_share,1.161
+fertility,1.287
+log_gdppc,1.828
+electricity_access,4.253
+repeat_prim,4.454
+pop_0_14_share,8.95
